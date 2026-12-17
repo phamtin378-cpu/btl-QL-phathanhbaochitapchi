@@ -1,0 +1,619 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6" pages="13">
+  <diagram id="p1" name="PR Quản lý tạp chí">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Biên tập viên" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=block;endFill=0;endSize=14;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý tạp chí&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả6" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả8" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thêm tạp chí&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" x="0.0025" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Sửa tạp chí&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xoá tạp chí&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm tạp chí&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả17" edge="1" parent="1" source="PRQuả16" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p2" name="PR Quản lý số báo">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="655" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="217.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Biên tập viên" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="357.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=block;endFill=0;endSize=14;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="292.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả6" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả8" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thêm số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Sửa số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xoá số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả17" edge="1" parent="1" source="PRQuả16" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Phát hành số báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="487.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả19" edge="1" parent="1" source="PRQuả18" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả20" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Gửi email thông báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="970" y="487.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả21" edge="1" parent="1" source="PRQuả18" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả20" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p3" name="PR Quản lý in ấn">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Biên tập viên" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=block;endFill=0;endSize=14;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý in ấn&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả6" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả8" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Chốt danh sách nhận báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Lập lệnh in&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xác nhận đã in&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p4" name="PR Quản lý giao báo">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;rounded=1;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;rounded=1;" value="Biên tập viên" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=block;endFill=0;endSize=14;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;rounded=1;" value="&lt;b&gt;Quản lý giao báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;rounded=1;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả6" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả8" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;rounded=1;" value="&lt;b&gt;Xem phiếu giao&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;rounded=1;" value="&lt;b&gt;In phiếu giao&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;rounded=1;" value="&lt;b&gt;Cập nhật trạng thái giao&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p5" name="PR Quản lý tài khoản">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý tài khoản&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thêm tài khoản&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Sửa tài khoản&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Khoá/mở khoá tài khoản&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm tài khoản&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p6" name="PR Quản lý độc giả">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="655" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="287.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="292.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thêm độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Sửa độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xoá độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xem đăng ký của độc giả&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="487.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả17" edge="1" parent="1" source="PRQuả16" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p7" name="PR Quản lý gói đăng ký">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thêm gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Sửa gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Ẩn/hiện gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả15" edge="1" parent="1" source="PRQuả14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p8" name="PR Quản lý đăng ký">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRQuả3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả5" edge="1" parent="1" source="PRQuả3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRQuả4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả7" edge="1" parent="1" source="PRQuả4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả9" edge="1" parent="1" source="PRQuả8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xem chi tiết đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả11" edge="1" parent="1" source="PRQuả10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Huỷ đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRQuả13" edge="1" parent="1" source="PRQuả12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRQuả4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p9" name="PR Duyệt số lượng in">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRDuy3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Duyệt số lượng in&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy5" edge="1" parent="1" source="PRDuy3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRDuy4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy7" edge="1" parent="1" source="PRDuy4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRDuy6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Duyệt và khoá số lượng in&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy9" edge="1" parent="1" source="PRDuy8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRDuy4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Từ chối lệnh in&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRDuy11" edge="1" parent="1" source="PRDuy10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRDuy4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p10" name="PR Hoá đơn &amp; thanh toán">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRHoá3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý hoá đơn và thanh toán&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá5" edge="1" parent="1" source="PRHoá3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRHoá4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá7" edge="1" parent="1" source="PRHoá4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRHoá6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tìm kiếm hoá đơn&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá9" edge="1" parent="1" source="PRHoá8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRHoá4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Ghi nhận thanh toán&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá11" edge="1" parent="1" source="PRHoá10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRHoá4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;In hoá đơn&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRHoá13" edge="1" parent="1" source="PRHoá12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRHoá4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p11" name="PR Thống kê báo cáo">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRThố3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Thống kê báo cáo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố5" edge="1" parent="1" source="PRThố3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRThố4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố7" edge="1" parent="1" source="PRThố4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRThố6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xem dashboard&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố9" edge="1" parent="1" source="PRThố8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRThố4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Báo cáo số lượng phát hành&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố11" edge="1" parent="1" source="PRThố10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRThố4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Báo cáo doanh thu&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố13" edge="1" parent="1" source="PRThố12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRThố4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xuất báo cáo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PRThố15" edge="1" parent="1" source="PRThố14" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRThố4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p13" name="PR Đặt báo định kỳ">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRĐặt3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Độc giả" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đặt báo định kỳ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt5" edge="1" parent="1" source="PRĐặt3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRĐặt4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt7" edge="1" parent="1" source="PRĐặt4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐặt6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Chọn gói đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt9" edge="1" parent="1" source="PRĐặt8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐặt4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tính thử thành tiền&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt11" edge="1" parent="1" source="PRĐặt10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐặt4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xác nhận đặt báo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt13" edge="1" parent="1" source="PRĐặt12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐặt4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Tạo hoá đơn&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="920" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐặt15" edge="1" parent="1" source="PRĐặt12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐặt14" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p14" name="PR Đăng ký của tôi">
+    <mxGraphModel dx="1144" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PRĐăn3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=13;fontStyle=1;labelBackgroundColor=none;" value="Độc giả" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Quản lý đăng ký của tôi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn5" edge="1" parent="1" source="PRĐăn3" style="endArrow=none;html=1;labelBackgroundColor=none;fontColor=default;" target="PRĐăn4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Đăng nhập&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn7" edge="1" parent="1" source="PRĐăn4" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐăn6" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Xem đăng ký của tôi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn9" edge="1" parent="1" source="PRĐăn8" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐăn4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Gia hạn đăng ký&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn11" edge="1" parent="1" source="PRĐăn10" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐăn4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;labelBackgroundColor=none;" value="&lt;b&gt;Huỷ đăng ký của tôi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="640" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="PRĐăn13" edge="1" parent="1" source="PRĐăn12" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=10;fontColor=default;labelBackgroundColor=none;" target="PRĐăn4" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
