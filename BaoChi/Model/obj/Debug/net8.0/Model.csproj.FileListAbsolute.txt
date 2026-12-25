@@ -1,0 +1,11 @@
+D:\BTL_QLbáo chí\BaoChi\Model\bin\Debug\net8.0\Model.deps.json
+D:\BTL_QLbáo chí\BaoChi\Model\bin\Debug\net8.0\Model.dll
+D:\BTL_QLbáo chí\BaoChi\Model\bin\Debug\net8.0\Model.pdb
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.AssemblyInfoInputs.cache
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.AssemblyInfo.cs
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.csproj.CoreCompileInputs.cache
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.dll
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\refint\Model.dll
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\Model.pdb
+D:\BTL_QLbáo chí\BaoChi\Model\obj\Debug\net8.0\ref\Model.dll

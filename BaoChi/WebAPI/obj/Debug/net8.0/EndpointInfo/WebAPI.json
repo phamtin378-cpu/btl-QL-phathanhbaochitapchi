@@ -1,0 +1,897 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "BaoChi - Đặt báo, hoá đơn, thanh toán",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/DangKy/dat-bao": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_goi": "GOI004"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_goi": "GOI004"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_goi": "GOI004"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/create-dang-ky": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_doc_gia": "DG005",
+                "ma_goi": "GOI005"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_doc_gia": "DG005",
+                "ma_goi": "GOI005"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_doc_gia": "DG005",
+                "ma_goi": "GOI005"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/cua-toi": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/search": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/get-by-id/{id}": {
+      "get": {
+        "tags": [
+          "DangKy"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/gia-han": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK001"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK001"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK001"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DangKy/huy": {
+      "post": {
+        "tags": [
+          "DangKy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK004",
+                "ly_do_huy": "Đổi địa chỉ"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK004",
+                "ly_do_huy": "Đổi địa chỉ"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DangKyModel"
+              },
+              "example": {
+                "ma_dang_ky": "DK004",
+                "ly_do_huy": "Đổi địa chỉ"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HoaDon/cua-toi": {
+      "post": {
+        "tags": [
+          "HoaDon"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HoaDon/search": {
+      "post": {
+        "tags": [
+          "HoaDon"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HoaDon/get-by-id/{id}": {
+      "get": {
+        "tags": [
+          "HoaDon"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HoaDon/xuat-hoa-don/{id}": {
+      "get": {
+        "tags": [
+          "HoaDon"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HoaDon/thanh-toan": {
+      "post": {
+        "tags": [
+          "HoaDon"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanTrucTuyenModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD006",
+                "gia_lap_loi": false
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanTrucTuyenModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD006",
+                "gia_lap_loi": false
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanTrucTuyenModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD006",
+                "gia_lap_loi": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ThanhToan/ghi-nhan": {
+      "post": {
+        "tags": [
+          "ThanhToan"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD004",
+                "so_tien": 105000,
+                "phuong_thuc": "TienMat"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD004",
+                "so_tien": 105000,
+                "phuong_thuc": "TienMat"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThanhToanModel"
+              },
+              "example": {
+                "ma_hoa_don": "HD004",
+                "so_tien": 105000,
+                "phuong_thuc": "TienMat"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ThanhToan/search": {
+      "post": {
+        "tags": [
+          "ThanhToan"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimKiemModel"
+              },
+              "example": {
+                "page_index": 1,
+                "page_size": 10,
+                "tu_khoa": ""
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Users/login": {
+      "post": {
+        "tags": [
+          "Users"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateModel"
+              },
+              "example": {
+                "username": "admin",
+                "password": "123456"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateModel"
+              },
+              "example": {
+                "username": "admin",
+                "password": "123456"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateModel"
+              },
+              "example": {
+                "username": "admin",
+                "password": "123456"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Users/refresh-token": {
+      "post": {
+        "tags": [
+          "Users"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenModel"
+              },
+              "example": {
+                "refresh_token": "dán refresh_token nhận được khi login"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenModel"
+              },
+              "example": {
+                "refresh_token": "dán refresh_token nhận được khi login"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenModel"
+              },
+              "example": {
+                "refresh_token": "dán refresh_token nhận được khi login"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AuthenticateModel": {
+        "required": [
+          "password",
+          "username"
+        ],
+        "type": "object",
+        "properties": {
+          "username": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "DangKyModel": {
+        "type": "object",
+        "properties": {
+          "ma_dang_ky": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_doc_gia": {
+            "type": "string",
+            "nullable": true
+          },
+          "ho_ten": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_goi": {
+            "type": "string",
+            "nullable": true
+          },
+          "ten_goi": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_tap_chi": {
+            "type": "string",
+            "nullable": true
+          },
+          "ten_tap_chi": {
+            "type": "string",
+            "nullable": true
+          },
+          "so_thang": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "gia_tien": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ngay_bat_dau": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ngay_ket_thuc": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "trang_thai": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_dang_ky_truoc": {
+            "type": "string",
+            "nullable": true
+          },
+          "ngay_huy": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ly_do_huy": {
+            "type": "string",
+            "nullable": true
+          },
+          "nguoi_tao": {
+            "type": "string",
+            "nullable": true
+          },
+          "ngay_tao": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ngay_cap_nhat": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ma_hoa_don": {
+            "type": "string",
+            "nullable": true
+          },
+          "trang_thai_hoa_don": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RefreshTokenModel": {
+        "required": [
+          "refresh_token"
+        ],
+        "type": "object",
+        "properties": {
+          "refresh_token": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ThanhToanModel": {
+        "type": "object",
+        "properties": {
+          "ma_thanh_toan": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_hoa_don": {
+            "type": "string",
+            "nullable": true
+          },
+          "ho_ten": {
+            "type": "string",
+            "nullable": true
+          },
+          "so_tien": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "phuong_thuc": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_giao_dich": {
+            "type": "string",
+            "nullable": true
+          },
+          "trang_thai": {
+            "type": "string",
+            "nullable": true
+          },
+          "ngay_thanh_toan": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "nguoi_ghi_nhan": {
+            "type": "string",
+            "nullable": true
+          },
+          "ghi_chu": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ThanhToanTrucTuyenModel": {
+        "type": "object",
+        "properties": {
+          "ma_hoa_don": {
+            "type": "string",
+            "nullable": true
+          },
+          "gia_lap_loi": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "TimKiemModel": {
+        "type": "object",
+        "properties": {
+          "page_index": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "page_size": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tu_khoa": {
+            "type": "string",
+            "nullable": true
+          },
+          "trang_thai": {
+            "type": "string",
+            "nullable": true
+          },
+          "sap_xep": {
+            "type": "string",
+            "nullable": true
+          },
+          "tu_ngay": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "den_ngay": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ma_tap_chi": {
+            "type": "string",
+            "nullable": true
+          },
+          "ma_doc_gia": {
+            "type": "string",
+            "nullable": true
+          },
+          "phuong_thuc": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Token được gắn TỰ ĐỘNG sau khi gọi api/Users/login. Chỉ dán tay khi muốn thử token khác.",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

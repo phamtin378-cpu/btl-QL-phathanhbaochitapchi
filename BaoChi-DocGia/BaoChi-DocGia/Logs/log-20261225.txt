@@ -1,0 +1,43 @@
+2026-12-25 21:50:16.194 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:50:16.444 +07:00 [INF] Now listening on: http://localhost:5003
+2026-12-25 21:50:16.522 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:50:16.525 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:50:16.531 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi-DocGia\BaoChi-DocGia
+2026-12-25 21:50:17.189 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger - null null
+2026-12-25 21:50:17.378 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger - 301 0 null 190.6873ms
+2026-12-25 21:50:17.393 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/index.html - null null
+2026-12-25 21:50:17.480 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/index.html - 200 null text/html;charset=utf-8 87.3421ms
+2026-12-25 21:50:17.496 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui.css - null null
+2026-12-25 21:50:17.504 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:50:17.498 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-bundle.js - null null
+2026-12-25 21:50:17.515 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 12.5951ms
+2026-12-25 21:50:17.499 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-25 21:50:17.581 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-25 21:50:17.581 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-25 21:50:17.585 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui.css - 200 152034 text/css 89.0751ms
+2026-12-25 21:50:17.586 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 87.9777ms
+2026-12-25 21:50:17.594 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-25 21:50:17.599 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 101.4645ms
+2026-12-25 21:50:17.789 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_vs/browserLink - null null
+2026-12-25 21:50:17.842 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.6682ms
+2026-12-25 21:50:17.939 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - null null
+2026-12-25 21:50:17.965 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.6479ms
+2026-12-25 21:50:17.979 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/favicon-32x32.png - null null
+2026-12-25 21:50:17.984 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-12-25 21:50:17.987 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/favicon-32x32.png - 200 628 image/png 7.2233ms
+2026-12-25 22:05:11.517 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5003/api/Users/register - application/json 215
+2026-12-25 22:05:11.577 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:05:12.522 +07:00 [INF] Executing endpoint 'BaoChi_DocGia.Controllers.UsersController.Register (BaoChi-DocGia)'
+2026-12-25 22:05:12.541 +07:00 [INF] Route matched with {action = "Register", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register(BaoChi_DocGia.Models.DangKyTaiKhoanModel) on controller BaoChi_DocGia.Controllers.UsersController (BaoChi-DocGia).
+2026-12-25 22:05:13.172 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_DocGia.Models.NguoiDungModel'.
+2026-12-25 22:05:13.191 +07:00 [INF] Executed action BaoChi_DocGia.Controllers.UsersController.Register (BaoChi-DocGia) in 644.1388ms
+2026-12-25 22:05:13.194 +07:00 [INF] Executed endpoint 'BaoChi_DocGia.Controllers.UsersController.Register (BaoChi-DocGia)'
+2026-12-25 22:05:13.196 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5003/api/Users/register - 200 null application/json; charset=utf-8 1678.8198ms
+2026-12-25 22:05:51.063 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5003/api/TapChi/tinh-thu - application/json 56
+2026-12-25 22:05:51.071 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:05:51.076 +07:00 [INF] Executing endpoint 'BaoChi_DocGia.Controllers.TapChiController.TinhThu (BaoChi-DocGia)'
+2026-12-25 22:05:51.089 +07:00 [INF] Route matched with {action = "TinhThu", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TinhThu(BaoChi_DocGia.Models.TinhThuModel) on controller BaoChi_DocGia.Controllers.TapChiController (BaoChi-DocGia).
+2026-12-25 22:05:51.150 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_DocGia.Models.TinhThuGoiModel'.
+2026-12-25 22:05:51.162 +07:00 [INF] Executed action BaoChi_DocGia.Controllers.TapChiController.TinhThu (BaoChi-DocGia) in 70.5872ms
+2026-12-25 22:05:51.164 +07:00 [INF] Executed endpoint 'BaoChi_DocGia.Controllers.TapChiController.TinhThu (BaoChi-DocGia)'
+2026-12-25 22:05:51.166 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5003/api/TapChi/tinh-thu - 200 null application/json; charset=utf-8 104.3728ms

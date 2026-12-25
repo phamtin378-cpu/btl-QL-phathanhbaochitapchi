@@ -1,0 +1,98 @@
+2026-12-25 21:48:03.263 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:48:03.416 +07:00 [INF] Now listening on: http://localhost:5001
+2026-12-25 21:48:03.448 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:48:03.449 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:48:03.451 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi-Admin\BaoChi-Admin
+2026-12-25 21:48:03.932 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger - null null
+2026-12-25 21:48:04.144 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger - 301 0 null 218.5347ms
+2026-12-25 21:48:04.153 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/index.html - null null
+2026-12-25 21:48:04.261 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 107.6548ms
+2026-12-25 21:48:04.314 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui.css - null null
+2026-12-25 21:48:04.318 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-25 21:48:04.318 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-bundle.js - null null
+2026-12-25 21:48:04.319 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:48:04.366 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 47.2426ms
+2026-12-25 21:48:04.384 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-25 21:48:04.384 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-25 21:48:04.390 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 72.2382ms
+2026-12-25 21:48:04.391 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui.css - 200 152034 text/css 76.8609ms
+2026-12-25 21:48:04.399 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-25 21:48:04.406 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 88.7081ms
+2026-12-25 21:48:04.588 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_vs/browserLink - null null
+2026-12-25 21:48:04.637 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.0515ms
+2026-12-25 21:48:04.719 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - null null
+2026-12-25 21:48:04.739 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/favicon-32x32.png - null null
+2026-12-25 21:48:04.807 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-12-25 21:48:04.813 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/favicon-32x32.png - 200 628 image/png 73.8227ms
+2026-12-25 21:48:04.845 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 125.8388ms
+2026-12-25 21:49:52.347 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:49:52.565 +07:00 [INF] Now listening on: http://localhost:5001
+2026-12-25 21:49:52.621 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:49:52.623 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:49:52.625 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi-Admin\BaoChi-Admin
+2026-12-25 21:49:53.081 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/index.html - null null
+2026-12-25 21:49:53.263 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 187.1203ms
+2026-12-25 21:49:53.623 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:49:53.623 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_vs/browserLink - null null
+2026-12-25 21:49:53.633 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 10.8032ms
+2026-12-25 21:49:53.676 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.384ms
+2026-12-25 21:49:53.738 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - null null
+2026-12-25 21:49:53.769 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.0916ms
+2026-12-25 22:21:41.700 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/Users/login - application/json 49
+2026-12-25 22:21:41.732 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:21:42.815 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.UsersController.Login (BaoChi-Admin)'
+2026-12-25 22:21:42.839 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(BaoChi_Admin.Models.AuthenticateModel) on controller BaoChi_Admin.Controllers.UsersController (BaoChi-Admin).
+2026-12-25 22:21:43.435 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-25 22:21:43.452 +07:00 [INF] Executed action BaoChi_Admin.Controllers.UsersController.Login (BaoChi-Admin) in 607.565ms
+2026-12-25 22:21:43.454 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.UsersController.Login (BaoChi-Admin)'
+2026-12-25 22:21:43.455 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/Users/login - 200 null application/json; charset=utf-8 1755.2891ms
+2026-12-25 22:22:08.486 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - application/json 53
+2026-12-25 22:22:08.492 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:22:08.562 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:22:08.567 +07:00 [INF] Route matched with {action = "Duyet", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Duyet(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:22:13.393 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin) in 4823.5369ms
+2026-12-25 22:22:13.396 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:22:13.413 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - 400 null application/json; charset=utf-8 4927.6198ms
+2026-12-25 22:23:15.854 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - application/json 74
+2026-12-25 22:23:15.863 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:23:15.868 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:23:15.877 +07:00 [INF] Route matched with {action = "TuChoi", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TuChoi(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:23:15.931 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin) in 51.2738ms
+2026-12-25 22:23:15.934 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:23:15.952 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - 400 null application/json; charset=utf-8 98.3647ms
+2026-12-25 22:23:30.064 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - application/json 53
+2026-12-25 22:23:30.069 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:23:30.072 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:23:30.073 +07:00 [INF] Route matched with {action = "Duyet", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Duyet(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:23:30.110 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin) in 34.0935ms
+2026-12-25 22:23:30.112 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:23:30.131 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - 400 null application/json; charset=utf-8 66.6795ms
+2026-12-25 22:23:41.827 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - application/json 74
+2026-12-25 22:23:41.832 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:23:41.834 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:23:41.835 +07:00 [INF] Route matched with {action = "TuChoi", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TuChoi(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:23:41.909 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Models.LenhInModel'.
+2026-12-25 22:23:41.918 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin) in 80.0109ms
+2026-12-25 22:23:41.920 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:23:41.921 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - 200 null application/json; charset=utf-8 94.0446ms
+2026-12-25 22:23:55.846 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - application/json 52
+2026-12-25 22:23:55.854 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:23:55.870 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:23:55.872 +07:00 [INF] Route matched with {action = "Duyet", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Duyet(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:23:55.907 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin) in 33.5316ms
+2026-12-25 22:23:55.910 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:23:55.927 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - 400 null application/json; charset=utf-8 81.2031ms
+2026-12-25 22:24:03.453 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - application/json 74
+2026-12-25 22:24:03.457 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:24:03.459 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:24:03.460 +07:00 [INF] Route matched with {action = "TuChoi", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TuChoi(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:24:03.495 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin) in 31.8054ms
+2026-12-25 22:24:03.500 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.TuChoi (BaoChi-Admin)'
+2026-12-25 22:24:03.518 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/tu-choi - 400 null application/json; charset=utf-8 65.4676ms
+2026-12-25 22:24:15.265 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - application/json 52
+2026-12-25 22:24:15.281 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:24:15.282 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:24:15.284 +07:00 [INF] Route matched with {action = "Duyet", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Duyet(BaoChi_Admin.Models.LenhInModel) on controller BaoChi_Admin.Controllers.LenhInController (BaoChi-Admin).
+2026-12-25 22:24:15.318 +07:00 [INF] Executed action BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin) in 31.6366ms
+2026-12-25 22:24:15.320 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.LenhInController.Duyet (BaoChi-Admin)'
+2026-12-25 22:24:15.337 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/LenhIn/duyet - 400 null application/json; charset=utf-8 71.9306ms

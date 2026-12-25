@@ -1,0 +1,507 @@
+[
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.BaoCaoController",
+    "Method": "DoanhThu",
+    "RelativePath": "api/BaoCao/doanh-thu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.LocBaoCaoModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.BaoCaoController",
+    "Method": "SoLuongPhatHanh",
+    "RelativePath": "api/BaoCao/so-luong-phat-hanh",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.LocBaoCaoModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.BaoCaoController",
+    "Method": "TongQuan",
+    "RelativePath": "api/BaoCao/tong-quan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.DocGiaController",
+    "Method": "CreateDocGia",
+    "RelativePath": "api/DocGia/create-doc-gia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.DocGiaModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.DocGiaController",
+    "Method": "Delete",
+    "RelativePath": "api/DocGia/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.DocGiaModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.DocGiaController",
+    "Method": "GetDatabyID",
+    "RelativePath": "api/DocGia/get-by-id/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.DocGiaController",
+    "Method": "Search",
+    "RelativePath": "api/DocGia/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.DocGiaController",
+    "Method": "UpdateDocGia",
+    "RelativePath": "api/DocGia/update-doc-gia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.DocGiaModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.GoiDangKyController",
+    "Method": "CreateGoiDangKy",
+    "RelativePath": "api/GoiDangKy/create-goi-dang-ky",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.GoiDangKyModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.GoiDangKyController",
+    "Method": "Delete",
+    "RelativePath": "api/GoiDangKy/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.GoiDangKyModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.GoiDangKyController",
+    "Method": "GetDatabyID",
+    "RelativePath": "api/GoiDangKy/get-by-id/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.GoiDangKyController",
+    "Method": "Search",
+    "RelativePath": "api/GoiDangKy/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.GoiDangKyController",
+    "Method": "UpdateGoiDangKy",
+    "RelativePath": "api/GoiDangKy/update-goi-dang-ky",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.GoiDangKyModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.LenhInController",
+    "Method": "Duyet",
+    "RelativePath": "api/LenhIn/duyet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.LenhInModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.LenhInController",
+    "Method": "GetDatabyID",
+    "RelativePath": "api/LenhIn/get-by-id/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.LenhInController",
+    "Method": "Search",
+    "RelativePath": "api/LenhIn/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.LenhInController",
+    "Method": "TuChoi",
+    "RelativePath": "api/LenhIn/tu-choi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.LenhInModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.NhatKyController",
+    "Method": "ChayLai",
+    "RelativePath": "api/NhatKy/chay-lai-tac-vu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TacVuNenModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.NhatKyController",
+    "Method": "Email",
+    "RelativePath": "api/NhatKy/email",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.NhatKyController",
+    "Method": "HeThong",
+    "RelativePath": "api/NhatKy/he-thong",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.NhatKyController",
+    "Method": "PhienBan",
+    "RelativePath": "api/NhatKy/phien-ban/{ten_bang}/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ten_bang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.NhatKyController",
+    "Method": "TacVu",
+    "RelativePath": "api/NhatKy/tac-vu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "ChangePassword",
+    "RelativePath": "api/Users/change-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.DoiMatKhauModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "CreateUser",
+    "RelativePath": "api/Users/create-user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.NguoiDungModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "Delete",
+    "RelativePath": "api/Users/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.NguoiDungModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "GetDatabyID",
+    "RelativePath": "api/Users/get-by-id/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "Login",
+    "RelativePath": "api/Users/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.AuthenticateModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "Logout",
+    "RelativePath": "api/Users/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.RefreshTokenModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "Me",
+    "RelativePath": "api/Users/me",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "RefreshToken",
+    "RelativePath": "api/Users/refresh-token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.RefreshTokenModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "Search",
+    "RelativePath": "api/Users/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.TimKiemModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BaoChi_Admin.Controllers.UsersController",
+    "Method": "UpdateUser",
+    "RelativePath": "api/Users/update-user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "BaoChi_Admin.Models.NguoiDungModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

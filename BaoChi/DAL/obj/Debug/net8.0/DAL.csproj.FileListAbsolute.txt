@@ -1,0 +1,15 @@
+D:\BTL_QLbáo chí\BaoChi\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\BTL_QLbáo chí\BaoChi\DAL\bin\Debug\net8.0\DAL.dll
+D:\BTL_QLbáo chí\BaoChi\DAL\bin\Debug\net8.0\DAL.pdb
+D:\BTL_QLbáo chí\BaoChi\DAL\bin\Debug\net8.0\Model.dll
+D:\BTL_QLbáo chí\BaoChi\DAL\bin\Debug\net8.0\Model.pdb
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.Up2Date
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.dll
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.pdb
+D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\ref\DAL.dll

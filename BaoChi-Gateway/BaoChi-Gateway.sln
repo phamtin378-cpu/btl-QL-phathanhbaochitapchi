@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaoChi-Gateway", "BaoChi-Gateway\BaoChi-Gateway.csproj", "{3807243E-A1AC-5BC4-BAEA-0D5D9EA026B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3807243E-A1AC-5BC4-BAEA-0D5D9EA026B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3807243E-A1AC-5BC4-BAEA-0D5D9EA026B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3807243E-A1AC-5BC4-BAEA-0D5D9EA026B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3807243E-A1AC-5BC4-BAEA-0D5D9EA026B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {146521CF-8B0B-54C4-A1D2-6AAAD6AD38A2}
+	EndGlobalSection
+EndGlobal

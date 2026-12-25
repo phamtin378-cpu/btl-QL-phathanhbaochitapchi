@@ -1,0 +1,112 @@
+2026-12-25 21:07:42.390 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:07:43.015 +07:00 [INF] Now listening on: http://localhost:5004
+2026-12-25 21:07:43.124 +07:00 [ERR] Job nền lỗi, thử lại sau 30 giây: Could not find stored procedure 'sp_dang_ky_quet_het_han'.
+2026-12-25 21:07:43.150 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:07:43.151 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:07:43.152 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi\WebAPI
+2026-12-25 21:07:43.489 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger - null null
+2026-12-25 21:07:43.737 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger - 301 0 null 275.0761ms
+2026-12-25 21:07:43.758 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/index.html - null null
+2026-12-25 21:07:43.824 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/index.html - 200 null text/html;charset=utf-8 66.4842ms
+2026-12-25 21:07:43.840 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui.css - null null
+2026-12-25 21:07:43.841 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui-bundle.js - null null
+2026-12-25 21:07:43.842 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-25 21:07:43.881 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-25 21:07:43.881 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-25 21:07:43.887 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 45.4142ms
+2026-12-25 21:07:43.886 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui.css - 200 152034 text/css 45.4873ms
+2026-12-25 21:07:43.892 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-25 21:07:43.901 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 59.7029ms
+2026-12-25 21:07:44.192 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:07:44.192 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/_vs/browserLink - null null
+2026-12-25 21:07:44.205 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 13.5141ms
+2026-12-25 21:07:44.450 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/_vs/browserLink - 200 null text/javascript; charset=UTF-8 257.9831ms
+2026-12-25 21:07:44.485 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/v1/swagger.json - null null
+2026-12-25 21:07:44.528 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/favicon-32x32.png - null null
+2026-12-25 21:07:44.532 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-12-25 21:07:44.535 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/favicon-32x32.png - 200 628 image/png 6.9758ms
+2026-12-25 21:07:44.599 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 113.9273ms
+2026-12-25 21:08:25.073 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:08:25.269 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger - null null
+2026-12-25 21:08:25.295 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:08:25.296 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:08:25.296 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi\WebAPI
+2026-12-25 21:08:25.346 +07:00 [ERR] Job nền lỗi, thử lại sau 30 giây: Could not find stored procedure 'sp_dang_ky_quet_het_han'.
+2026-12-25 21:08:25.374 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - null null
+2026-12-25 21:08:25.380 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger - 301 null null 114.3291ms
+2026-12-25 21:08:25.416 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 null text/html;charset=utf-8 42.013ms
+2026-12-25 21:08:25.428 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui-bundle.js - null null
+2026-12-25 21:08:25.432 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:08:25.432 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui.css - null null
+2026-12-25 21:08:25.434 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-25 21:08:25.441 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 5.2428ms
+2026-12-25 21:08:25.448 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-25 21:08:25.448 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-25 21:08:25.448 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-25 21:08:25.450 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui.css - 200 152034 text/css 18.6901ms
+2026-12-25 21:08:25.456 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 22.3684ms
+2026-12-25 21:08:25.500 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 71.6093ms
+2026-12-25 21:08:25.709 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - null null
+2026-12-25 21:08:25.739 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.636ms
+2026-12-25 21:08:25.840 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - null null
+2026-12-25 21:08:25.966 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 125.9684ms
+2026-12-25 21:08:25.978 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/favicon-32x32.png - null null
+2026-12-25 21:08:25.980 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-12-25 21:08:25.980 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/favicon-32x32.png - 200 628 image/png 1.9959ms
+2026-12-25 21:38:57.892 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-25 21:38:58.296 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - null null
+2026-12-25 21:38:58.335 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-25 21:38:58.340 +07:00 [INF] Hosting environment: Development
+2026-12-25 21:38:58.342 +07:00 [INF] Content root path: D:\BTL_QLbáo chí\BaoChi\WebAPI
+2026-12-25 21:38:58.754 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 null text/html;charset=utf-8 470.5906ms
+2026-12-25 21:38:58.789 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-25 21:38:58.797 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 3.4829ms
+2026-12-25 21:38:58.931 +07:00 [INF] Đã xử lý 1 tác vụ trong hàng đợi
+2026-12-25 21:38:59.126 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - null null
+2026-12-25 21:38:59.218 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 null text/javascript; charset=UTF-8 93.9277ms
+2026-12-25 21:38:59.281 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - null null
+2026-12-25 21:38:59.300 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.6251ms
+2026-12-25 21:39:25.712 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44323/api/Users/login - application/json 52
+2026-12-25 21:39:25.749 +07:00 [INF] CORS policy execution successful.
+2026-12-25 21:39:26.978 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2026-12-25 21:39:27.003 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Model.AuthenticateModel) on controller WebAPI.Controllers.UsersController (WebAPI).
+2026-12-25 21:39:27.214 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-25 21:39:27.230 +07:00 [INF] Executed action WebAPI.Controllers.UsersController.Login (WebAPI) in 222.3015ms
+2026-12-25 21:39:27.230 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2026-12-25 21:39:27.230 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44323/api/Users/login - 200 null application/json; charset=utf-8 1518.8261ms
+2026-12-25 21:39:55.245 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44323/api/DangKy/cua-toi - application/json 57
+2026-12-25 21:39:55.250 +07:00 [INF] CORS policy execution successful.
+2026-12-25 21:39:55.321 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.DangKyController.CuaToi (WebAPI)'
+2026-12-25 21:39:55.324 +07:00 [INF] Route matched with {action = "CuaToi", controller = "DangKy"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CuaToi(Model.TimKiemModel) on controller WebAPI.Controllers.DangKyController (WebAPI).
+2026-12-25 21:39:55.454 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.ResponseModel'.
+2026-12-25 21:39:55.487 +07:00 [INF] Executed action WebAPI.Controllers.DangKyController.CuaToi (WebAPI) in 163.4105ms
+2026-12-25 21:39:55.488 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.DangKyController.CuaToi (WebAPI)'
+2026-12-25 21:39:55.488 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44323/api/DangKy/cua-toi - 200 null application/json; charset=utf-8 243.2722ms
+2026-12-25 22:07:03.351 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44323/api/Users/login - application/json 55
+2026-12-25 22:07:03.355 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:07:03.358 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2026-12-25 22:07:03.358 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Model.AuthenticateModel) on controller WebAPI.Controllers.UsersController (WebAPI).
+2026-12-25 22:07:03.395 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-25 22:07:03.395 +07:00 [INF] Executed action WebAPI.Controllers.UsersController.Login (WebAPI) in 36.7819ms
+2026-12-25 22:07:03.396 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2026-12-25 22:07:03.396 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44323/api/Users/login - 200 null application/json; charset=utf-8 44.9958ms
+2026-12-25 22:07:39.595 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44323/api/DangKy/dat-bao - application/json 24
+2026-12-25 22:07:39.597 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:07:39.601 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.DangKyController.DatBao (WebAPI)'
+2026-12-25 22:07:39.605 +07:00 [INF] Route matched with {action = "DatBao", controller = "DangKy"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DatBao(Model.DangKyModel) on controller WebAPI.Controllers.DangKyController (WebAPI).
+2026-12-25 22:07:39.781 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.DangKyModel'.
+2026-12-25 22:07:39.782 +07:00 [INF] Executed action WebAPI.Controllers.DangKyController.DatBao (WebAPI) in 176.5667ms
+2026-12-25 22:07:39.782 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.DangKyController.DatBao (WebAPI)'
+2026-12-25 22:07:39.782 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44323/api/DangKy/dat-bao - 200 null application/json; charset=utf-8 188.0811ms
+2026-12-25 22:07:40.500 +07:00 [INF] Đã xử lý 1 tác vụ trong hàng đợi
+2026-12-25 22:08:23.883 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44323/api/HoaDon/thanh-toan - application/json 51
+2026-12-25 22:08:23.883 +07:00 [INF] CORS policy execution successful.
+2026-12-25 22:08:23.891 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.HoaDonController.ThanhToan (WebAPI)'
+2026-12-25 22:08:23.893 +07:00 [INF] Route matched with {action = "ThanhToan", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThanhToan(Model.ThanhToanTrucTuyenModel) on controller WebAPI.Controllers.HoaDonController (WebAPI).
+2026-12-25 22:08:24.395 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.HoaDonModel'.
+2026-12-25 22:08:24.400 +07:00 [INF] Executed action WebAPI.Controllers.HoaDonController.ThanhToan (WebAPI) in 506.9032ms
+2026-12-25 22:08:24.401 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.HoaDonController.ThanhToan (WebAPI)'
+2026-12-25 22:08:24.401 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44323/api/HoaDon/thanh-toan - 200 null application/json; charset=utf-8 518.332ms
+2026-12-25 22:08:25.766 +07:00 [INF] Đã xử lý 1 tác vụ trong hàng đợi
+2026-12-25 22:11:21.466 +07:00 [INF] Đã xử lý 1 tác vụ trong hàng đợi
+2026-12-25 22:18:23.053 +07:00 [INF] Đã xử lý 1 tác vụ trong hàng đợi
