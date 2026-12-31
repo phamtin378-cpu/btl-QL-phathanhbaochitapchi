@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
-  <diagram name="Page-1" id="otSPbUb1mkKVl_zdfJ-V">
-    <mxGraphModel dx="1373" dy="988" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+  <diagram name="uc tổng quát" id="otSPbUb1mkKVl_zdfJ-V">
+    <mxGraphModel dx="1288" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -25,14 +25,14 @@
         <mxCell id="L7ylNia9BSTtNyH0_8so-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quản lý gói đăng ký" vertex="1">
           <mxGeometry height="70" width="140" x="230" y="650" as="geometry" />
         </mxCell>
-        <mxCell id="L7ylNia9BSTtNyH0_8so-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quản lý hóa đơn" vertex="1">
+        <mxCell id="L7ylNia9BSTtNyH0_8so-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quản lý hóa đơn và thanh toán" vertex="1">
           <mxGeometry height="70" width="140" x="230" y="730" as="geometry" />
         </mxCell>
         <mxCell id="L7ylNia9BSTtNyH0_8so-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quản lý đăng ký" vertex="1">
           <mxGeometry height="70" width="140" x="230" y="810" as="geometry" />
         </mxCell>
         <mxCell id="L7ylNia9BSTtNyH0_8so-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Thống kê báo cáo" vertex="1">
-          <mxGeometry height="70" width="140" x="230" y="890" as="geometry" />
+          <mxGeometry height="70" width="140" x="230" y="990" as="geometry" />
         </mxCell>
         <mxCell id="L7ylNia9BSTtNyH0_8so-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Đăng ký tài khoản" vertex="1">
           <mxGeometry height="70" width="140" x="860" y="170" as="geometry" />
@@ -115,7 +115,7 @@
             <mxPoint x="447" y="740" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="L7ylNia9BSTtNyH0_8so-37" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#333333;entryX=0.23;entryY=-0.021;entryDx=0;entryDy=0;entryPerimeter=0;" target="L7ylNia9BSTtNyH0_8so-9" value="">
+        <mxCell id="L7ylNia9BSTtNyH0_8so-37" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#333333;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="L7ylNia9BSTtNyH0_8so-9" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="100" y="670" as="sourcePoint" />
             <mxPoint x="447" y="760" as="targetPoint" />
@@ -229,7 +229,7 @@
             <mxPoint x="681" y="1137" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="L7ylNia9BSTtNyH0_8so-58" edge="1" parent="1" source="L7ylNia9BSTtNyH0_8so-9" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="L7ylNia9BSTtNyH0_8so-20" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+        <mxCell id="L7ylNia9BSTtNyH0_8so-58" edge="1" parent="1" source="L7ylNia9BSTtNyH0_8so-9" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.442;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;" target="L7ylNia9BSTtNyH0_8so-20" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
           <mxGeometry relative="1" width="160" as="geometry">
             <mxPoint x="440" y="830" as="sourcePoint" />
             <mxPoint x="701" y="1157" as="targetPoint" />
@@ -288,6 +288,22 @@
             <mxPoint as="offset" />
             <mxPoint x="860" y="760" as="sourcePoint" />
             <mxPoint x="1121" y="1087" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrnQBPdN1Yd8Tne9Nawf-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quản lý tài khoản" vertex="1">
+          <mxGeometry height="70" width="140" x="230" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="xrnQBPdN1Yd8Tne9Nawf-2" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#333333;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="xrnQBPdN1Yd8Tne9Nawf-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="690" as="sourcePoint" />
+            <mxPoint x="251" y="1060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrnQBPdN1Yd8Tne9Nawf-3" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;exitX=0.969;exitY=0.189;exitDx=0;exitDy=0;exitPerimeter=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" x="0.1217" y="-22" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="360" y="924" as="sourcePoint" />
+            <mxPoint x="670" y="500" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>

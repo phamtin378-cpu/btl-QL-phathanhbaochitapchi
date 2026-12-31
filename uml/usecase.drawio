@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
   <diagram name="uc tổng quát" id="otSPbUb1mkKVl_zdfJ-V">
-    <mxGraphModel dx="1288" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+    <mxGraphModel dx="1471" dy="1059" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -305,6 +305,12 @@
             <mxPoint x="360" y="924" as="sourcePoint" />
             <mxPoint x="670" y="500" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="86dn6YIQl2pRq_GUHaPU-3" parent="1" style="swimlane;startSize=0;" value="" vertex="1">
+          <mxGeometry height="1030" width="870" x="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="86dn6YIQl2pRq_GUHaPU-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontStyle=1" value="QUẢN LÝ PHÁT HÀNH BÁO CHÍ VÀ TẠP CHÍ" vertex="1">
+          <mxGeometry height="30" width="740" x="270" y="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
