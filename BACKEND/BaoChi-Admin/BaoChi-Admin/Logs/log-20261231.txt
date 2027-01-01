@@ -1,0 +1,44 @@
+2026-12-31 15:18:58.961 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-31 15:18:59.326 +07:00 [INF] Now listening on: http://localhost:5001
+2026-12-31 15:18:59.390 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-31 15:18:59.392 +07:00 [INF] Hosting environment: Development
+2026-12-31 15:18:59.393 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-Admin\BaoChi-Admin
+2026-12-31 15:19:00.316 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger - null null
+2026-12-31 15:19:00.576 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger - 301 0 null 268.6094ms
+2026-12-31 15:19:00.661 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/index.html - null null
+2026-12-31 15:19:00.760 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 99.6499ms
+2026-12-31 15:19:00.788 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui.css - null null
+2026-12-31 15:19:00.792 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-bundle.js - null null
+2026-12-31 15:19:00.792 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-31 15:19:00.861 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-31 15:19:00.861 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-31 15:19:00.867 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui.css - 200 152034 text/css 78.2902ms
+2026-12-31 15:19:00.868 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 75.9436ms
+2026-12-31 15:19:00.877 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-31 15:19:00.885 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 93.0381ms
+2026-12-31 15:19:01.195 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_vs/browserLink - null null
+2026-12-31 15:19:01.195 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-31 15:19:01.210 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 16.3283ms
+2026-12-31 15:19:01.320 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 126.1999ms
+2026-12-31 15:19:01.641 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/Users/refresh-token - application/json 108
+2026-12-31 15:19:01.759 +07:00 [INF] CORS policy execution successful.
+2026-12-31 15:19:04.310 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin)'
+2026-12-31 15:19:04.407 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RefreshToken(BaoChi_Admin.Models.RefreshTokenModel) on controller BaoChi_Admin.Controllers.UsersController (BaoChi-Admin).
+2026-12-31 15:19:06.490 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 15:19:06.518 +07:00 [INF] Executed action BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin) in 2093.7039ms
+2026-12-31 15:19:06.521 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin)'
+2026-12-31 15:19:06.523 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/Users/refresh-token - 200 null application/json; charset=utf-8 4881.7254ms
+2026-12-31 15:19:06.531 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - null null
+2026-12-31 15:19:06.565 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 33.8763ms
+2026-12-31 15:20:14.825 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/health - null null
+2026-12-31 15:20:14.845 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:15.017 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:15.022 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/health - 200 null application/json; charset=utf-8 197.3735ms
+2026-12-31 15:20:25.732 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/health - null null
+2026-12-31 15:20:25.754 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:25.831 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:25.839 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/health - 200 null application/json; charset=utf-8 106.4481ms
+2026-12-31 15:20:43.542 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/health - null null
+2026-12-31 15:20:43.555 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:43.582 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:43.591 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/health - 200 null application/json; charset=utf-8 49.0882ms

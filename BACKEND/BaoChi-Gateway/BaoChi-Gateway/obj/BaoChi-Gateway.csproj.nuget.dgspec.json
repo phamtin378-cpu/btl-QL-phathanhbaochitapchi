@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj": {}
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj": {}
   },
   "projects": {
-    "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
         "projectName": "BaoChi-Gateway",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

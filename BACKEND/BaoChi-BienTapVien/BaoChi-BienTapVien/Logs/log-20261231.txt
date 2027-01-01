@@ -1,0 +1,243 @@
+2026-12-31 14:40:32.367 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-31 14:40:32.588 +07:00 [INF] Now listening on: http://localhost:5002
+2026-12-31 14:40:32.621 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-31 14:40:32.622 +07:00 [INF] Hosting environment: Development
+2026-12-31 14:40:32.623 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-BienTapVien\BaoChi-BienTapVien
+2026-12-31 14:40:33.629 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger - null null
+2026-12-31 14:40:33.884 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger - 301 0 null 266.7861ms
+2026-12-31 14:40:33.893 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/index.html - null null
+2026-12-31 14:40:33.993 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/index.html - 200 null text/html;charset=utf-8 100.4146ms
+2026-12-31 14:40:34.021 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui.css - null null
+2026-12-31 14:40:34.023 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-31 14:40:34.025 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui-bundle.js - null null
+2026-12-31 14:40:34.035 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-31 14:40:34.059 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 23.4706ms
+2026-12-31 14:40:34.083 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-31 14:40:34.083 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-31 14:40:34.092 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 68.6278ms
+2026-12-31 14:40:34.093 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui.css - 200 152034 text/css 71.5068ms
+2026-12-31 14:40:34.103 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-31 14:40:34.108 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 82.8092ms
+2026-12-31 14:40:34.337 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_vs/browserLink - null null
+2026-12-31 14:40:34.403 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.4782ms
+2026-12-31 14:40:34.465 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - application/json 108
+2026-12-31 14:40:34.527 +07:00 [INF] CORS policy execution successful.
+2026-12-31 14:40:35.763 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2026-12-31 14:40:35.791 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RefreshToken(BaoChi_BienTapVien.Models.RefreshTokenModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 14:40:36.627 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 14:40:36.651 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien) in 851.245ms
+2026-12-31 14:40:36.655 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2026-12-31 14:40:36.657 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - 200 null application/json; charset=utf-8 2192.1752ms
+2026-12-31 14:40:36.662 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - null null
+2026-12-31 14:40:36.693 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.7534ms
+2026-12-31 14:41:36.023 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/001 - null null
+2026-12-31 14:41:36.143 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:41:36.149 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:41:42.864 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 6710.0113ms
+2026-12-31 14:41:42.869 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:41:42.900 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/001 - 404 null application/json; charset=utf-8 6876.8323ms
+2026-12-31 14:41:53.136 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/id001 - null null
+2026-12-31 14:41:53.150 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:41:53.155 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:41:53.207 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 46.5208ms
+2026-12-31 14:41:53.211 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:41:53.242 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/id001 - 404 null application/json; charset=utf-8 105.7825ms
+2026-12-31 14:43:05.560 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - null null
+2026-12-31 14:43:05.568 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:43:05.571 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:43:05.608 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 14:43:05.628 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 52.2021ms
+2026-12-31 14:43:05.639 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:43:05.641 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - 200 null application/json; charset=utf-8 81.139ms
+2026-12-31 14:43:29.110 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - null null
+2026-12-31 14:43:29.121 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:43:29.123 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:43:29.141 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 14:43:29.145 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 17.4082ms
+2026-12-31 14:43:29.158 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:43:29.163 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - 200 null application/json; charset=utf-8 54.5658ms
+2026-12-31 14:45:40.316 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/login - application/json 49
+2026-12-31 14:45:40.334 +07:00 [INF] CORS policy execution successful.
+2026-12-31 14:45:40.336 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 14:45:40.342 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(BaoChi_BienTapVien.Models.AuthenticateModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 14:45:40.409 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 14:45:40.417 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien) in 70.8534ms
+2026-12-31 14:45:40.423 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 14:45:40.427 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/login - 200 null application/json; charset=utf-8 111.9143ms
+2026-12-31 14:46:00.816 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/login - application/json 52
+2026-12-31 14:46:00.825 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/30/2026 8:39:37 AM', Current time (UTC): '12/31/2026 7:46:00 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 14:46:00.886 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/30/2026 8:39:37 AM', Current time (UTC): '12/31/2026 7:46:00 AM'.
+2026-12-31 14:46:00.888 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 14:46:00.891 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(BaoChi_BienTapVien.Models.AuthenticateModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 14:46:00.903 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 14:46:00.906 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien) in 9.5781ms
+2026-12-31 14:46:00.909 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 14:46:00.912 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/login - 200 null application/json; charset=utf-8 95.8791ms
+2026-12-31 14:46:39.026 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - application/json 52
+2026-12-31 14:46:39.035 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:46:39.038 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:46:39.060 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 14:46:39.065 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 21.5008ms
+2026-12-31 14:46:39.070 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:46:39.075 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - 200 null application/json; charset=utf-8 48.915ms
+2026-12-31 14:46:48.974 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC005 - application/json 52
+2026-12-31 14:46:48.984 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:46:48.986 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 14:46:48.991 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 14:46:48.994 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 4.0889ms
+2026-12-31 14:46:48.997 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 14:46:48.999 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC005 - 200 null application/json; charset=utf-8 27.0654ms
+2026-12-31 15:19:34.309 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-31 15:19:34.540 +07:00 [INF] Now listening on: http://localhost:5002
+2026-12-31 15:19:34.601 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-31 15:19:34.604 +07:00 [INF] Hosting environment: Development
+2026-12-31 15:19:34.607 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-BienTapVien\BaoChi-BienTapVien
+2026-12-31 15:19:34.973 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/index.html - null null
+2026-12-31 15:19:35.222 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/index.html - 200 null text/html;charset=utf-8 252.7623ms
+2026-12-31 15:19:35.631 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-31 15:19:35.632 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_vs/browserLink - null null
+2026-12-31 15:19:35.640 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.2938ms
+2026-12-31 15:19:35.706 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_vs/browserLink - 200 null text/javascript; charset=UTF-8 74.1095ms
+2026-12-31 15:19:35.866 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - application/json 108
+2026-12-31 15:19:35.930 +07:00 [INF] CORS policy execution successful.
+2026-12-31 15:19:36.045 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2026-12-31 15:19:36.066 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RefreshToken(BaoChi_BienTapVien.Models.RefreshTokenModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 15:19:36.445 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 15:19:36.461 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien) in 388.7008ms
+2026-12-31 15:19:36.464 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2026-12-31 15:19:36.466 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - 200 null application/json; charset=utf-8 599.7297ms
+2026-12-31 15:19:36.473 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - null null
+2026-12-31 15:19:36.501 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.7661ms
+2026-12-31 15:20:15.050 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/health - null null
+2026-12-31 15:20:15.066 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:15.187 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:15.196 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/health - 200 null application/json; charset=utf-8 145.3781ms
+2026-12-31 15:20:25.844 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/health - null null
+2026-12-31 15:20:25.910 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:25.936 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:25.939 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/health - 200 null application/json; charset=utf-8 95.1746ms
+2026-12-31 15:20:43.596 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/health - null null
+2026-12-31 15:20:43.609 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:43.622 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:43.626 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/health - 200 null application/json; charset=utf-8 29.519ms
+2026-12-31 15:27:54.066 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - application/json 52
+2026-12-31 15:27:54.126 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:27:54 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:27:54.197 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:27:54 AM'.
+2026-12-31 15:27:54.208 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|BienTapVien)
+2026-12-31 15:27:54.216 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-31 15:27:54.218 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - 401 0 null 152.7695ms
+2026-12-31 15:28:03.717 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - application/json 52
+2026-12-31 15:28:03.728 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:03 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:28:03.733 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:03 AM'.
+2026-12-31 15:28:03.745 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|BienTapVien)
+2026-12-31 15:28:03.748 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-31 15:28:03.750 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - 401 0 null 32.9576ms
+2026-12-31 15:28:11.373 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - application/json 52
+2026-12-31 15:28:11.401 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:11 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:28:11.413 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:11 AM'.
+2026-12-31 15:28:11.417 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|BienTapVien)
+2026-12-31 15:28:11.420 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-31 15:28:11.427 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - 401 0 null 53.5236ms
+2026-12-31 15:28:23.871 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - null null
+2026-12-31 15:28:23.885 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:23 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:28:23.893 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:23 AM'.
+2026-12-31 15:28:23.897 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|BienTapVien)
+2026-12-31 15:28:23.899 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-31 15:28:23.905 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - 401 0 null 33.5108ms
+2026-12-31 15:28:38.223 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/login - application/json 49
+2026-12-31 15:28:38.236 +07:00 [INF] CORS policy execution successful.
+2026-12-31 15:28:38.241 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 15:28:38.254 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(BaoChi_BienTapVien.Models.AuthenticateModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 15:28:38.369 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 15:28:38.373 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien) in 107.8148ms
+2026-12-31 15:28:38.377 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 15:28:38.380 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/login - 200 null application/json; charset=utf-8 156.924ms
+2026-12-31 15:28:57.281 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/Users/login - null null
+2026-12-31 15:28:57.293 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:57 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:28:57.297 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:28:57 AM'.
+2026-12-31 15:28:57.300 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:28:57.302 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:28:57.304 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/Users/login - 405 0 null 23.7966ms
+2026-12-31 15:29:13.122 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/Users/login - application/json 52
+2026-12-31 15:29:13.141 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:29:13 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-31 15:29:13.146 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/31/2026 8:16:00 AM', Current time (UTC): '12/31/2026 8:29:13 AM'.
+2026-12-31 15:29:13.150 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:29:13.154 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:29:13.159 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/Users/login - 405 0 null 37.1297ms
+2026-12-31 15:29:29.430 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/Users/login - application/json 52
+2026-12-31 15:29:29.439 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:29:29.448 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-12-31 15:29:29.451 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/Users/login - 405 0 null 21.1106ms
+2026-12-31 15:29:34.756 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/login - application/json 52
+2026-12-31 15:29:34.763 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 15:29:34.765 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(BaoChi_BienTapVien.Models.AuthenticateModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2026-12-31 15:29:34.816 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-31 15:29:34.826 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien) in 57.711ms
+2026-12-31 15:29:34.838 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.Login (BaoChi-BienTapVien)'
+2026-12-31 15:29:34.861 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/login - 200 null application/json; charset=utf-8 105.4987ms
+2026-12-31 15:30:07.036 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/id001 - null null
+2026-12-31 15:30:07.075 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:07.087 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 15:30:07.265 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 172.8942ms
+2026-12-31 15:30:07.272 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:07.339 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/id001 - 404 null application/json; charset=utf-8 303.2269ms
+2026-12-31 15:30:40.881 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - application/json 52
+2026-12-31 15:30:40.890 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:40.894 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 15:30:40.928 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 15:30:40.973 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 74.0253ms
+2026-12-31 15:30:40.980 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:40.985 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC001 - 200 null application/json; charset=utf-8 104.0165ms
+2026-12-31 15:30:45.302 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - application/json 52
+2026-12-31 15:30:45.308 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:45.313 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 15:30:45.333 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 15:30:45.337 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 14.6399ms
+2026-12-31 15:30:45.340 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:45.342 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC002 - 200 null application/json; charset=utf-8 40.634ms
+2026-12-31 15:30:48.590 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC004 - application/json 52
+2026-12-31 15:30:48.615 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:48.621 +07:00 [INF] Route matched with {action = "GetDatabyID", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDatabyID(System.String) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2026-12-31 15:30:48.644 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Models.TapChiModel'.
+2026-12-31 15:30:48.650 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien) in 20.703ms
+2026-12-31 15:30:48.655 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.GetDatabyID (BaoChi-BienTapVien)'
+2026-12-31 15:30:48.659 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/TapChi/get-by-id/TC004 - 200 null application/json; charset=utf-8 69.5527ms

@@ -2401,11 +2401,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi\\WebAPI\\WebAPI.csproj",
+      "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\WebAPI\\WebAPI.csproj",
       "projectName": "WebAPI",
-      "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\WebAPI\\WebAPI.csproj",
+      "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\WebAPI\\WebAPI.csproj",
       "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-      "outputPath": "D:\\BTL_QLbáo chí\\BaoChi\\WebAPI\\obj\\",
+      "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\WebAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2426,14 +2426,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj": {
-              "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj"
+            "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj": {
+              "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj"
             },
-            "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj": {
-              "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj"
+            "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj": {
+              "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj"
             },
-            "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj": {
-              "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj"
+            "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj": {
+              "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj"
             }
           }
         }

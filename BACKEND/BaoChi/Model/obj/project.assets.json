@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj",
+      "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
       "projectName": "Model",
-      "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj",
+      "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
       "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-      "outputPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\obj\\",
+      "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -15,3 +15,21 @@ D:\BTL_QLbáo chí\BaoChi\BLL\obj\Debug\net8.0\BLL.dll
 D:\BTL_QLbáo chí\BaoChi\BLL\obj\Debug\net8.0\refint\BLL.dll
 D:\BTL_QLbáo chí\BaoChi\BLL\obj\Debug\net8.0\BLL.pdb
 D:\BTL_QLbáo chí\BaoChi\BLL\obj\Debug\net8.0\ref\BLL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\BLL.deps.json
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\BLL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\BLL.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\DAL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\Model.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\DAL.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\bin\Debug\net8.0\Model.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.csproj.AssemblyReference.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.AssemblyInfoInputs.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.AssemblyInfo.cs
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.csproj.CoreCompileInputs.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.sourcelink.json
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.csproj.Up2Date
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\refint\BLL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\BLL.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\BLL\obj\Debug\net8.0\ref\BLL.dll

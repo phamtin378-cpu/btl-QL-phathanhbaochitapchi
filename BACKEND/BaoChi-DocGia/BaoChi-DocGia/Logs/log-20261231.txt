@@ -1,0 +1,36 @@
+2026-12-31 15:19:21.403 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-31 15:19:21.669 +07:00 [INF] Now listening on: http://localhost:5003
+2026-12-31 15:19:21.724 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-31 15:19:21.728 +07:00 [INF] Hosting environment: Development
+2026-12-31 15:19:21.730 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-DocGia\BaoChi-DocGia
+2026-12-31 15:19:22.132 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger - null null
+2026-12-31 15:19:22.311 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger - 301 0 null 183.7984ms
+2026-12-31 15:19:22.320 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/index.html - null null
+2026-12-31 15:19:22.407 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/index.html - 200 null text/html;charset=utf-8 86.9685ms
+2026-12-31 15:19:22.431 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui.css - null null
+2026-12-31 15:19:22.434 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-31 15:19:22.434 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-bundle.js - null null
+2026-12-31 15:19:22.434 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-31 15:19:22.481 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 43.9715ms
+2026-12-31 15:19:22.495 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-12-31 15:19:22.495 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-12-31 15:19:22.508 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui.css - 200 152034 text/css 76.6831ms
+2026-12-31 15:19:22.508 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 74.3221ms
+2026-12-31 15:19:22.513 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-12-31 15:19:22.522 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 88.0138ms
+2026-12-31 15:19:22.747 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_vs/browserLink - null null
+2026-12-31 15:19:22.910 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 163.0865ms
+2026-12-31 15:19:23.146 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - null null
+2026-12-31 15:19:23.215 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 69.8907ms
+2026-12-31 15:20:15.220 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/health - null null
+2026-12-31 15:20:17.143 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:18.054 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:18.060 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/health - 200 null application/json; charset=utf-8 2842.7107ms
+2026-12-31 15:20:25.942 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/health - null null
+2026-12-31 15:20:25.955 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:26.035 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:26.044 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/health - 200 null application/json; charset=utf-8 102.4086ms
+2026-12-31 15:20:43.629 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/health - null null
+2026-12-31 15:20:43.646 +07:00 [INF] Executing endpoint 'Health checks'
+2026-12-31 15:20:43.659 +07:00 [INF] Executed endpoint 'Health checks'
+2026-12-31 15:20:43.662 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/health - 200 null application/json; charset=utf-8 33.3138ms

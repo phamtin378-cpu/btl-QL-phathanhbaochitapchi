@@ -13,3 +13,19 @@ D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.dll
 D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\refint\DAL.dll
 D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\DAL.pdb
 D:\BTL_QLbáo chí\BaoChi\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\bin\Debug\net8.0\DAL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\bin\Debug\net8.0\DAL.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\bin\Debug\net8.0\Model.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\bin\Debug\net8.0\Model.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.sourcelink.json
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.csproj.Up2Date
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\DAL.pdb
+D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\DAL\obj\Debug\net8.0\ref\DAL.dll

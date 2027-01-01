@@ -1,25 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\",
+  "WorkspaceRootPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4623B5F6-EA47-520A-8002-7A2E310E5424}|BLL\\BLL.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi\\bll\\interfaces\\iemailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4623B5F6-EA47-520A-8002-7A2E310E5424}|BLL\\BLL.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi\\bll\\interfaces\\iemailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4623B5F6-EA47-520A-8002-7A2E310E5424}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\iemailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi\\dal\\interfaces\\ihoadonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi\\dal\\interfaces\\ihoadonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\ihoadonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi\\dal\\docgiarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi\\dal\\docgiarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BEB45BD2-5B5D-53F7-BCE4-B1487300274A}|DAL\\DAL.csproj|solutionrelative:dal\\docgiarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1A2350DB-D643-563B-9798-F3C76C0CD0E7}|WebAPI\\WebAPI.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{1A2350DB-D643-563B-9798-F3C76C0CD0E7}|WebAPI\\WebAPI.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{1A2350DB-D643-563B-9798-F3C76C0CD0E7}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC849C94-DF38-57D1-8A9F-881EF6BE321D}|Model\\Model.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi\\model\\model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{EC849C94-DF38-57D1-8A9F-881EF6BE321D}|Model\\Model.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi\\model\\model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{EC849C94-DF38-57D1-8A9F-881EF6BE321D}|Model\\Model.csproj|solutionrelative:model\\model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -44,9 +44,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "IEmailBusiness.cs",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\BLL\\Interfaces\\IEmailBusiness.cs",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\Interfaces\\IEmailBusiness.cs",
               "RelativeDocumentMoniker": "BLL\\Interfaces\\IEmailBusiness.cs",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\BLL\\Interfaces\\IEmailBusiness.cs",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\Interfaces\\IEmailBusiness.cs",
               "RelativeToolTip": "BLL\\Interfaces\\IEmailBusiness.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -57,9 +57,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "IHoaDonRepository.cs",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\DAL\\Interfaces\\IHoaDonRepository.cs",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\Interfaces\\IHoaDonRepository.cs",
               "RelativeDocumentMoniker": "DAL\\Interfaces\\IHoaDonRepository.cs",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\DAL\\Interfaces\\IHoaDonRepository.cs",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\Interfaces\\IHoaDonRepository.cs",
               "RelativeToolTip": "DAL\\Interfaces\\IHoaDonRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -69,9 +69,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "DocGiaRepository.cs",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\DAL\\DocGiaRepository.cs",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DocGiaRepository.cs",
               "RelativeDocumentMoniker": "DAL\\DocGiaRepository.cs",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\DAL\\DocGiaRepository.cs",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DocGiaRepository.cs",
               "RelativeToolTip": "DAL\\DocGiaRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -81,9 +81,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\WebAPI\\appsettings.json",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\WebAPI\\appsettings.json",
               "RelativeDocumentMoniker": "WebAPI\\appsettings.json",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\WebAPI\\appsettings.json",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\WebAPI\\appsettings.json",
               "RelativeToolTip": "WebAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -93,9 +93,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Model.csproj",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\Model\\Model.csproj",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
               "RelativeDocumentMoniker": "Model\\Model.csproj",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi\\Model\\Model.csproj",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
               "RelativeToolTip": "Model\\Model.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",

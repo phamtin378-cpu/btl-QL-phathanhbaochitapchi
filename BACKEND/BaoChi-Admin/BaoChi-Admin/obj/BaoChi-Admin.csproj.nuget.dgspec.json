@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BTL_QLbáo chí\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj": {}
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj": {}
   },
   "projects": {
-    "D:\\BTL_QLbáo chí\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj",
         "projectName": "BaoChi-Admin",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Admin\\BaoChi-Admin\\BaoChi-Admin.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi-Admin\\BaoChi-Admin\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Admin\\BaoChi-Admin\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

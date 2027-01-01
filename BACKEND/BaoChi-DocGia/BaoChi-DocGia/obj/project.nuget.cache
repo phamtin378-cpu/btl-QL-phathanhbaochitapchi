@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KQVl41SnevI=",
+  "dgSpecHash": "eTcCxCTQcDA=",
   "success": true,
-  "projectFilePath": "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
+  "projectFilePath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Acer\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
     "C:\\Users\\Acer\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.34\\microsoft.aspnetcore.authentication.jwtbearer.8.0.34.nupkg.sha512",

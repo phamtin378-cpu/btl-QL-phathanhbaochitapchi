@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xGY4Kv4KDbA=",
+  "dgSpecHash": "OISeKxI0D0w=",
   "success": true,
-  "projectFilePath": "D:\\BTL_QLbáo chí\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
+  "projectFilePath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-Gateway\\BaoChi-Gateway\\BaoChi-Gateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Acer\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",
     "C:\\Users\\Acer\\.nuget\\packages\\ipaddressrange\\6.3.0\\ipaddressrange.6.3.0.nupkg.sha512",

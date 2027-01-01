@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi-BienTapVien\\",
+  "WorkspaceRootPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-BienTapVien\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{84C5E8B8-8ACD-5759-91B9-FEA57B3B7EE5}|BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj|d:\\btl_qlb\u00E1o ch\u00ED\\baochi-bientapvien\\baochi-bientapvien\\baochi-bientapvien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{84C5E8B8-8ACD-5759-91B9-FEA57B3B7EE5}|BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj|d:\\btl-ql-phathanhbaochitapchi\\backend\\baochi-bientapvien\\baochi-bientapvien\\baochi-bientapvien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{84C5E8B8-8ACD-5759-91B9-FEA57B3B7EE5}|BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj|solutionrelative:baochi-bientapvien\\baochi-bientapvien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -27,12 +27,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BaoChi-BienTapVien",
-              "DocumentMoniker": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi-BienTapVien\\BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
+              "Title": "BaoChi-BienTapVien.csproj",
+              "DocumentMoniker": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-BienTapVien\\BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
               "RelativeDocumentMoniker": "BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
-              "ToolTip": "D:\\BTL_QLb\u00E1o ch\u00ED\\BaoChi-BienTapVien\\BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
+              "ToolTip": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-BienTapVien\\BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
               "RelativeToolTip": "BaoChi-BienTapVien\\BaoChi-BienTapVien.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-25T14:47:16.945Z",
               "EditorCaption": ""

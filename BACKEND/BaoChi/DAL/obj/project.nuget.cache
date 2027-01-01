@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qex8bab9Fso=",
+  "dgSpecHash": "KXxa0XD2Rs0=",
   "success": true,
-  "projectFilePath": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj",
+  "projectFilePath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Acer\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
     "C:\\Users\\Acer\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",

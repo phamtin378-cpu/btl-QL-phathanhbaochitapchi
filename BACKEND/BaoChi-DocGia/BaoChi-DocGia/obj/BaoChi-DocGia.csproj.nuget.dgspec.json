@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj": {}
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj": {}
   },
   "projects": {
-    "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
         "projectName": "BaoChi-DocGia",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\BaoChi-DocGia.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi-DocGia\\BaoChi-DocGia\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi-DocGia\\BaoChi-DocGia\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

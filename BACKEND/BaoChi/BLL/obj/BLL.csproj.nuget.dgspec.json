@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj": {}
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj": {}
   },
   "projects": {
-    "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj",
         "projectName": "BLL",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\BLL.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\BLL.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi\\BLL\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\BLL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,11 +32,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj": {
-                "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj"
+              "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj": {
+                "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj"
               },
-              "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj": {
-                "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj"
+              "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj": {
+                "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj"
               }
             }
           }
@@ -82,14 +82,14 @@
         }
       }
     },
-    "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj",
         "projectName": "DAL",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\DAL.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\DAL.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi\\DAL\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\DAL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -110,8 +110,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj": {
-                "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj"
+              "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj": {
+                "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj"
               }
             }
           }
@@ -165,14 +165,14 @@
         }
       }
     },
-    "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj": {
+    "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj",
+        "projectUniqueName": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
         "projectName": "Model",
-        "projectPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\Model.csproj",
+        "projectPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\Model.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\BTL_QLbáo chí\\BaoChi\\Model\\obj\\",
+        "outputPath": "D:\\btl-QL-phathanhbaochitapchi\\BACKEND\\BaoChi\\Model\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
