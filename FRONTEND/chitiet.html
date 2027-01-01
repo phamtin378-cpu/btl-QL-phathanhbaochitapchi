@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chi tiết tạp chí</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container">
+    <div class="khung">
+        <div class="row">
+            <div class="col-md-3" id="anh"></div>
+            <div class="col-md-9" id="thongTin"></div>
+        </div>
+
+        <h5 class="mt-4">Gói đăng ký</h5>
+        <div class="form-inline mb-2">
+            <label class="mr-2">Ngày bắt đầu nhận báo</label>
+            <input type="date" id="ngayBatDau" class="form-control mr-2">
+            <small class="text-muted">Bỏ trống: tính từ hôm nay</small>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered table-sm">
+                <thead class="thead-light">
+                    <tr>
+                        <th>Gói</th>
+                        <th>Kỳ hạn</th>
+                        <th>Giá gốc</th>
+                        <th>Giảm</th>
+                        <th>Còn phải trả</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="dsGoi"></tbody>
+            </table>
+        </div>
+        <div id="ketQuaTinh"></div>
+
+        <h5 class="mt-4">Các số đã phát hành</h5>
+        <div class="table-responsive">
+            <table class="table table-bordered table-sm">
+                <thead class="thead-light">
+                    <tr>
+                        <th>Số báo</th>
+                        <th>Ngày phát hành</th>
+                        <th>Nội dung</th>
+                    </tr>
+                </thead>
+                <tbody id="dsSoBao"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/chitiet.js"></script>
+</body>
+</html>

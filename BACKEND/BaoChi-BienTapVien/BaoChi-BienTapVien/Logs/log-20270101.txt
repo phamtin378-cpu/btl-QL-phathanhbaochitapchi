@@ -1,0 +1,84 @@
+2027-01-01 22:28:11.247 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2027-01-01 22:28:11.482 +07:00 [INF] Now listening on: http://localhost:5002
+2027-01-01 22:28:11.537 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2027-01-01 22:28:11.539 +07:00 [INF] Hosting environment: Development
+2027-01-01 22:28:11.541 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-BienTapVien\BaoChi-BienTapVien
+2027-01-01 22:28:11.896 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/index.html - null null
+2027-01-01 22:28:12.139 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/index.html - 200 null text/html;charset=utf-8 243.9915ms
+2027-01-01 22:28:12.557 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_vs/browserLink - null null
+2027-01-01 22:28:12.557 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - null null
+2027-01-01 22:28:12.570 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 12.8568ms
+2027-01-01 22:28:12.653 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_vs/browserLink - 200 null text/javascript; charset=UTF-8 95.2405ms
+2027-01-01 22:28:12.825 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - application/json 108
+2027-01-01 22:28:12.855 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/favicon-32x32.png - null null
+2027-01-01 22:28:12.876 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2027-01-01 22:28:12.880 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/favicon-32x32.png - 200 628 image/png 24.8138ms
+2027-01-01 22:28:12.888 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:28:14.069 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2027-01-01 22:28:14.096 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RefreshToken(BaoChi_BienTapVien.Models.RefreshTokenModel) on controller BaoChi_BienTapVien.Controllers.UsersController (BaoChi-BienTapVien).
+2027-01-01 22:28:14.820 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2027-01-01 22:28:14.842 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien) in 734.621ms
+2027-01-01 22:28:14.846 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.UsersController.RefreshToken (BaoChi-BienTapVien)'
+2027-01-01 22:28:14.848 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/Users/refresh-token - 200 null application/json; charset=utf-8 2023.2302ms
+2027-01-01 22:28:14.855 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - null null
+2027-01-01 22:28:14.884 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 28.628ms
+2027-01-01 22:28:34.365 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/health - null null
+2027-01-01 22:28:34.375 +07:00 [INF] Executing endpoint 'Health checks'
+2027-01-01 22:28:34.452 +07:00 [INF] Executed endpoint 'Health checks'
+2027-01-01 22:28:34.458 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/health - 200 null application/json; charset=utf-8 92.7364ms
+2027-01-01 22:30:16.736 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/TapChi/search - application/json 82
+2027-01-01 22:30:16.747 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:16.798 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:16.803 +07:00 [INF] Route matched with {action = "Search", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2027-01-01 22:30:16.847 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:16.867 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien) in 61.6453ms
+2027-01-01 22:30:16.870 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:16.872 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/TapChi/search - 200 null application/json; charset=utf-8 136.1441ms
+2027-01-01 22:30:20.349 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/TapChi/search - application/json 15
+2027-01-01 22:30:20.359 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:20.364 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:20.367 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/SoBao/search - application/json 76
+2027-01-01 22:30:20.373 +07:00 [INF] Route matched with {action = "Search", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2027-01-01 22:30:20.376 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:20.381 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:20.384 +07:00 [INF] Route matched with {action = "Search", controller = "SoBao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.SoBaoController (BaoChi-BienTapVien).
+2027-01-01 22:30:20.392 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:20.395 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien) in 16.4764ms
+2027-01-01 22:30:20.398 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:20.399 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/TapChi/search - 200 null application/json; charset=utf-8 50.3758ms
+2027-01-01 22:30:20.453 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:20.463 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien) in 76.9297ms
+2027-01-01 22:30:20.466 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:20.467 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/SoBao/search - 200 null application/json; charset=utf-8 100.5458ms
+2027-01-01 22:30:21.167 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/LenhIn/search - application/json 60
+2027-01-01 22:30:21.180 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:21.183 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.LenhInController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:21.186 +07:00 [INF] Route matched with {action = "Search", controller = "LenhIn"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.LenhInController (BaoChi-BienTapVien).
+2027-01-01 22:30:21.220 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:21.227 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.LenhInController.Search (BaoChi-BienTapVien) in 37.9346ms
+2027-01-01 22:30:21.230 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.LenhInController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:21.231 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/LenhIn/search - 200 null application/json; charset=utf-8 65.1996ms
+2027-01-01 22:30:22.809 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/SoBao/search - application/json 15
+2027-01-01 22:30:22.820 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:22.822 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:22.825 +07:00 [INF] Route matched with {action = "Search", controller = "SoBao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.SoBaoController (BaoChi-BienTapVien).
+2027-01-01 22:30:22.836 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/PhieuGiao/search - application/json 75
+2027-01-01 22:30:22.844 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:22.847 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.PhieuGiaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:22.850 +07:00 [INF] Route matched with {action = "Search", controller = "PhieuGiao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.PhieuGiaoController (BaoChi-BienTapVien).
+2027-01-01 22:30:22.851 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:22.863 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien) in 33.9572ms
+2027-01-01 22:30:22.865 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.SoBaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:22.866 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/SoBao/search - 200 null application/json; charset=utf-8 57.3089ms
+2027-01-01 22:30:22.930 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:22.936 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.PhieuGiaoController.Search (BaoChi-BienTapVien) in 75.4338ms
+2027-01-01 22:30:22.938 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.PhieuGiaoController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:22.939 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/PhieuGiao/search - 200 null application/json; charset=utf-8 103.0334ms
+2027-01-01 22:30:24.703 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5002/api/TapChi/search - application/json 15
+2027-01-01 22:30:24.707 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:24.709 +07:00 [INF] Executing endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:24.711 +07:00 [INF] Route matched with {action = "Search", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_BienTapVien.Models.TimKiemModel) on controller BaoChi_BienTapVien.Controllers.TapChiController (BaoChi-BienTapVien).
+2027-01-01 22:30:24.726 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_BienTapVien.Code.ResponseModel'.
+2027-01-01 22:30:24.728 +07:00 [INF] Executed action BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien) in 14.6741ms
+2027-01-01 22:30:24.730 +07:00 [INF] Executed endpoint 'BaoChi_BienTapVien.Controllers.TapChiController.Search (BaoChi-BienTapVien)'
+2027-01-01 22:30:24.732 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5002/api/TapChi/search - 200 null application/json; charset=utf-8 29.5082ms

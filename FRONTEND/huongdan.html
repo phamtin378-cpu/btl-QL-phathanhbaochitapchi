@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hướng dẫn</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container py-4">
+<div class="khung">
+
+<h3>Hướng dẫn chạy và giải thích cách hoạt động</h3>
+
+<h5 class="mt-4">1. Cách chạy</h5>
+<ol>
+    <li>Bật SQL Server (CSDL <code>QL_BaoChi_TapChi</code> đã tạo bằng 2 file trong thư mục SQL).</li>
+    <li>Chạy đủ 5 project: BaoChi-Admin, BaoChi-BienTapVien, BaoChi-DocGia, BaoChi và BaoChi-Gateway. Mở <code>http://localhost:5000</code> để xem dịch vụ nào đang chạy.</li>
+    <li>Mở file <code>index.html</code> bằng Chrome (bấm đúp cũng được, hoặc dùng Live Server của VS Code).</li>
+    <li>Đăng nhập bằng <code>admin</code>, <code>btv01</code> hoặc <code>docgia01</code>, mật khẩu <code>123456</code>.</li>
+</ol>
+
+<h5 class="mt-4">2. Các thư mục</h5>
+<pre class="bg-light border p-3">FRONTEND
+├── index.html, login.html, chitiet.html ...   các trang chung và trang của độc giả
+├── admin-tapchi.html, admin-sobao.html ...    các trang quản lý (Quản trị, Biên tập viên)
+└── assets
+    ├── css    bootstrap.min.css (thư viện), style.css (tự viết)
+    ├── img    ảnh; img/upload là ảnh bìa tạp chí
+    └── js     jquery.min.js, bootstrap.bundle.min.js (thư viện)
+               global.js        dùng chung cho mọi trang
+               admin-tapchi.js  của riêng trang admin-tapchi.html, các trang khác tương tự</pre>
+<p>Quy tắc: <b>mỗi trang html có 1 file js cùng tên</b>. HTML chỉ dựng khung, JS lấy dữ liệu đổ vào khung.</p>
+
+<h5 class="mt-4">3. Nguyên lý: dữ liệu đi như thế nào</h5>
+<p>Giao diện không đọc được CSDL. Nó chỉ gửi yêu cầu HTTP tới Gateway và nhận về JSON. Ví dụ khi mở trang Tạp chí:</p>
+<pre class="bg-light border p-3">admin-tapchi.html   trình duyệt tải trang, lúc này bảng còn trống
+      │
+admin-tapchi.js     LoadTapChi() gọi goiApi("POST", "/api-bientapvien/tapchi/search", {...})
+      │
+global.js           goiApi() dùng $.ajax gửi tới http://localhost:5000/api-bientapvien/tapchi/search
+      │             kèm header  Authorization: Bearer &lt;token&gt;
+      ▼
+Gateway (5000)      kiểm tra token, tra ocelot.json rồi chuyển tới http://localhost:5002/api/TapChi/search
+      ▼
+BaoChi-BienTapVien  TapChiController.Search kiểm tra vai trò, gọi stored procedure sp_tap_chi_search
+      ▼
+SQL Server          trả các dòng dữ liệu
+      │
+      └──────────►  đi ngược về trình duyệt dạng JSON: { totalItems, page, pageSize, data: [...] }
+                    LoadTapChi() lặp qua data, ghép thành các thẻ &lt;tr&gt; rồi đưa vào bảng bằng $("#danhSach").html(...)</pre>
+<p>Trang không tải lại, chỉ phần bảng thay đổi. Cách làm này gọi là <b>AJAX</b>. Các nút Thêm, Sửa, Xoá cũng đi đúng con đường trên, chỉ khác đường dẫn API và dữ liệu gửi kèm.</p>
+
+<h5 class="mt-4">4. Đăng nhập và token</h5>
+<ol>
+    <li><code>login.js</code> gửi tài khoản, mật khẩu. Backend kiểm tra đúng thì trả về <code>token</code>, <code>refresh_token</code> và vai trò.</li>
+    <li>Giao diện cất các thứ đó vào <code>localStorage</code> (bộ nhớ của trình duyệt), nên chuyển trang vẫn còn.</li>
+    <li>Từ đó mỗi lần gọi API, <code>goiApi</code> tự gắn token. Backend đọc token để biết ai đang gọi và có quyền không.</li>
+    <li>Token sống 30 phút. Hết hạn thì backend trả mã 401, <code>goiApi</code> tự đem <code>refresh_token</code> đổi lấy token mới rồi gọi lại, người dùng không phải đăng nhập lại.</li>
+</ol>
+<p>Hàm <code>kiemTraQuyen</code> ở giao diện chỉ để ẩn trang cho tiện. Ai đó sửa JavaScript vẫn không lấy được dữ liệu, vì backend tự kiểm tra quyền và trả 401 hoặc 403.</p>
+
+<h5 class="mt-4">5. Đọc hiểu 1 trang quản lý</h5>
+<p>Đọc kỹ <code>admin-tapchi.js</code>, các trang quản lý khác viết theo cùng khuôn:</p>
+<table class="table table-bordered table-sm">
+    <tr><th>Hàm</th><th>Việc nó làm</th></tr>
+    <tr><td><code>$(document).ready(...)</code></td><td>Chạy khi trang tải xong: tải danh sách và gắn việc cho các nút</td></tr>
+    <tr><td><code>LoadTapChi(trang)</code></td><td>Đọc ô tìm kiếm, gọi API search, vẽ bảng và nút phân trang</td></tr>
+    <tr><td><code>ThemMoi()</code></td><td>Mở hộp nhập trống</td></tr>
+    <tr><td><code>Sua(ma)</code></td><td>Gọi get-by-id lấy 1 dòng, đổ vào hộp nhập</td></tr>
+    <tr><td><code>Luu()</code></td><td>Gom ô nhập thành object, có mã thì gọi update, chưa có mã thì gọi create</td></tr>
+    <tr><td><code>Xoa(ma)</code></td><td>Hỏi lại, gọi delete, tải lại danh sách</td></tr>
+</table>
+<p>Muốn xem tận mắt: bấm <b>F12</b>, mở tab <b>Network</b> rồi bấm Tìm. Chọn dòng <code>search</code> để xem Headers (có token), Payload (dữ liệu gửi đi), Response (dữ liệu nhận về). Tab <b>Console</b> cũng in ra từng lần gọi.</p>
+
+<h5 class="mt-4">6. Trang nào gọi API nào</h5>
+<div class="table-responsive">
+    <table class="table table-bordered table-sm">
+            <tr><th>Trang</th><th>Ai dùng</th><th>API (qua Gateway)</th><th>Dịch vụ xử lý</th></tr>
+            <tr><td>login.html</td><td>Mọi người</td><td>/api-baochi/users/login</td><td>BaoChi (5004)</td></tr>
+            <tr><td>dangkytaikhoan.html, quenmatkhau.html</td><td>Mọi người</td><td>/api-docgia/users/register, forgot-password, reset-password</td><td>BaoChi-DocGia (5003)</td></tr>
+            <tr><td>doimatkhau.html</td><td>Đã đăng nhập</td><td>(theo vai trò)/users/me, change-password, logout</td><td>dịch vụ của vai trò đó</td></tr>
+            <tr><td>index.html, chitiet.html</td><td>Mọi người</td><td>/api-docgia/tapchi/search, get-by-id, goi-dang-ky, so-bao, tinh-thu</td><td>BaoChi-DocGia (5003)</td></tr>
+            <tr><td>chitiet.html (nút Đặt báo)</td><td>Độc giả</td><td>/api-baochi/dangky/dat-bao</td><td>BaoChi (5004)</td></tr>
+            <tr><td>dangkycuatoi.html</td><td>Độc giả</td><td>/api-baochi/dangky/cua-toi, gia-han, huy</td><td>BaoChi (5004)</td></tr>
+            <tr><td>hoadoncuatoi.html</td><td>Độc giả</td><td>/api-baochi/hoadon/cua-toi, thanh-toan, xuat-hoa-don</td><td>BaoChi (5004)</td></tr>
+            <tr><td>giaobao.html, hoso.html</td><td>Độc giả</td><td>/api-docgia/giaobao/cua-toi, hoso/cua-toi, hoso/luu-ho-so</td><td>BaoChi-DocGia (5003)</td></tr>
+            <tr><td>admin-tapchi.html</td><td>Biên tập viên, Quản trị</td><td>/api-bientapvien/tapchi/...</td><td>BaoChi-BienTapVien (5002)</td></tr>
+            <tr><td>admin-sobao.html</td><td>Biên tập viên, Quản trị</td><td>/api-bientapvien/sobao/..., lenhin/create-lenh-in</td><td>BaoChi-BienTapVien (5002)</td></tr>
+            <tr><td>admin-lenhin.html</td><td>Biên tập viên, Quản trị</td><td>/api-bientapvien/lenhin/search, xac-nhan-in; /api-admin/lenhin/duyet, tu-choi (chỉ Quản trị)</td><td>BaoChi-BienTapVien (5002), BaoChi-Admin (5001)</td></tr>
+            <tr><td>admin-phieugiao.html</td><td>Biên tập viên, Quản trị</td><td>/api-bientapvien/phieugiao/search, cap-nhat</td><td>BaoChi-BienTapVien (5002)</td></tr>
+            <tr><td>admin-tongquan.html, admin-baocao.html</td><td>Quản trị</td><td>/api-admin/baocao/...</td><td>BaoChi-Admin (5001)</td></tr>
+            <tr><td>admin-docgia.html, admin-goidangky.html, admin-nguoidung.html</td><td>Quản trị</td><td>/api-admin/docgia/..., goidangky/..., users/...</td><td>BaoChi-Admin (5001)</td></tr>
+            <tr><td>admin-dangky.html, admin-hoadon.html</td><td>Quản trị</td><td>/api-baochi/dangky/..., hoadon/..., thanhtoan/ghi-nhan</td><td>BaoChi (5004)</td></tr>
+    </table>
+</div>
+
+<h5 class="mt-4">7. Chạy thử trọn 1 quy trình</h5>
+<ol>
+    <li><code>docgia01</code>: Trang chủ, chọn <b>Báo Kinh tế Tuần</b>, Đặt báo, sang Hoá đơn bấm Thanh toán. (Tài khoản này đã có sẵn đăng ký Tạp chí Khoa học &amp; Công nghệ nên đặt lại sẽ bị báo trùng.)</li>
+    <li><code>btv01</code>: Số báo, Thêm số báo cho Báo Kinh tế Tuần (ngày phát hành nằm trong thời hạn đăng ký ở bước 1), Phát hành, Chốt danh sách, Lập lệnh in.</li>
+    <li><code>admin</code>: Lệnh in, Duyệt.</li>
+    <li><code>btv01</code>: Lệnh in, Xác nhận đã in. Sang Giao báo, bấm Bắt đầu giao rồi Đã giao.</li>
+    <li><code>docgia01</code>: Theo dõi giao báo, thấy phiếu đã giao. <code>admin</code>: xem Báo cáo.</li>
+</ol>
+
+<h5 class="mt-4">8. Lỗi hay gặp</h5>
+<table class="table table-bordered table-sm">
+    <tr><th>Hiện tượng</th><th>Nguyên nhân và cách sửa</th></tr>
+    <tr><td>"Không kết nối được tới Gateway"</td><td>Chưa chạy BaoChi-Gateway, hoặc Gateway chạy cổng khác. Cổng khác thì sửa dòng <code>current_url</code> đầu file <code>global.js</code></td></tr>
+    <tr><td>"Gateway đang chạy nhưng dịch vụ phía sau chưa chạy"</td><td>Thiếu 1 trong 4 project còn lại, xem bảng ở mục 6 để biết project nào</td></tr>
+    <tr><td>"Có lỗi xảy ra" hoặc lỗi 500</td><td>Thường do SQL Server chưa bật hoặc chưa chạy file stored procedure, xem thư mục Logs của dịch vụ</td></tr>
+    <tr><td>Quên mật khẩu nhưng không thấy email</td><td>Cấu hình hiện tại không gửi email thật mà ghi ra file html trong thư mục <code>EmailDaGui</code> của project BaoChi-DocGia, mở file mới nhất để lấy mã</td></tr>
+    <tr><td>Bấm Bắt đầu giao bị báo "Số báo chưa in xong"</td><td>Đúng quy trình: phải duyệt lệnh in và xác nhận đã in trước</td></tr>
+    <tr><td>Sửa js mà trang không đổi</td><td>Bấm Ctrl + F5 để trình duyệt tải lại file mới</td></tr>
+    <tr><td>Thêm tạp chí nhưng ảnh bìa không hiện</td><td>Chép ảnh vào <code>assets/img/upload</code>, ô Ảnh bìa ghi đúng <code>upload/ten-anh.jpg</code></td></tr>
+</table>
+
+</div>
+</div>
+
+</body>
+</html>

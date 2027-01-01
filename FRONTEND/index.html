@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Báo và tạp chí đang phát hành</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container">
+    <div class="khung">
+        <h4>Báo và tạp chí đang phát hành</h4>
+        <div class="form-inline mb-3">
+            <input id="tuKhoa" class="form-control mr-2" placeholder="Tên tạp chí...">
+            <select id="chuKy" class="form-control mr-2">
+                <option value="">-- Mọi chu kỳ --</option>
+                <option value="Tuan">Hằng tuần</option>
+                <option value="NuaThang">Nửa tháng</option>
+                <option value="Thang">Hằng tháng</option>
+                <option value="Quy">Hằng quý</option>
+            </select>
+            <select id="sapXep" class="form-control mr-2">
+                <option value="">-- Sắp xếp --</option>
+                <option value="ten_asc">Tên A - Z</option>
+                <option value="gia_asc">Giá thấp đến cao</option>
+                <option value="gia_desc">Giá cao đến thấp</option>
+            </select>
+            <button id="btnTim" class="btn btn-primary mr-2">Tìm</button>
+        </div>
+        <div class="row" id="danhSach"></div>
+        <div id="phanTrang"></div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/index.js"></script>
+</body>
+</html>

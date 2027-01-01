@@ -1,0 +1,51 @@
+2027-01-01 22:27:49.054 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2027-01-01 22:27:49.896 +07:00 [INF] Now listening on: http://localhost:5004
+2027-01-01 22:27:50.029 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2027-01-01 22:27:50.031 +07:00 [INF] Hosting environment: Development
+2027-01-01 22:27:50.032 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi\WebAPI
+2027-01-01 22:27:51.294 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/index.html - null null
+2027-01-01 22:27:51.477 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/index.html - 200 null text/html;charset=utf-8 189.2292ms
+2027-01-01 22:27:51.505 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/_framework/aspnetcore-browser-refresh.js - null null
+2027-01-01 22:27:51.515 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 9.6385ms
+2027-01-01 22:27:51.790 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/_vs/browserLink - null null
+2027-01-01 22:27:51.849 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.167ms
+2027-01-01 22:27:51.909 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/v1/swagger.json - null null
+2027-01-01 22:27:51.954 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/swagger/favicon-32x32.png - null null
+2027-01-01 22:27:51.961 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 52.6858ms
+2027-01-01 22:27:51.967 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2027-01-01 22:27:51.985 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/swagger/favicon-32x32.png - 200 628 image/png 30.4737ms
+2027-01-01 22:28:32.966 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5004/health - null null
+2027-01-01 22:28:34.120 +07:00 [INF] Executing endpoint 'Health checks'
+2027-01-01 22:28:34.220 +07:00 [INF] Executed endpoint 'Health checks'
+2027-01-01 22:28:34.227 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5004/health - 200 null application/json; charset=utf-8 1268.0651ms
+2027-01-01 22:29:56.575 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5004/api/Users/login - application/json 53
+2027-01-01 22:29:56.589 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:29:56.593 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2027-01-01 22:29:56.613 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Model.AuthenticateModel) on controller WebAPI.Controllers.UsersController (WebAPI).
+2027-01-01 22:30:00.668 +07:00 [INF] Executed action WebAPI.Controllers.UsersController.Login (WebAPI) in 4047.9467ms
+2027-01-01 22:30:00.672 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2027-01-01 22:30:00.693 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5004/api/Users/login - 400 null application/json; charset=utf-8 4118.183ms
+2027-01-01 22:30:14.203 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5004/api/Users/login - application/json 40
+2027-01-01 22:30:14.217 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:14.220 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2027-01-01 22:30:14.222 +07:00 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Model.AuthenticateModel) on controller WebAPI.Controllers.UsersController (WebAPI).
+2027-01-01 22:30:14.364 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2027-01-01 22:30:14.373 +07:00 [INF] Executed action WebAPI.Controllers.UsersController.Login (WebAPI) in 148.4646ms
+2027-01-01 22:30:14.376 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.UsersController.Login (WebAPI)'
+2027-01-01 22:30:14.377 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5004/api/Users/login - 200 null application/json; charset=utf-8 174.3681ms
+2027-01-01 22:30:26.475 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5004/api/DangKy/search - application/json 60
+2027-01-01 22:30:26.480 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:26.535 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.DangKyController.Search (WebAPI)'
+2027-01-01 22:30:26.540 +07:00 [INF] Route matched with {action = "Search", controller = "DangKy"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(Model.TimKiemModel) on controller WebAPI.Controllers.DangKyController (WebAPI).
+2027-01-01 22:30:26.601 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.ResponseModel'.
+2027-01-01 22:30:26.634 +07:00 [INF] Executed action WebAPI.Controllers.DangKyController.Search (WebAPI) in 91.3299ms
+2027-01-01 22:30:26.636 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.DangKyController.Search (WebAPI)'
+2027-01-01 22:30:26.638 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5004/api/DangKy/search - 200 null application/json; charset=utf-8 163.3823ms
+2027-01-01 22:30:30.510 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5004/api/HoaDon/search - application/json 60
+2027-01-01 22:30:30.515 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:30.518 +07:00 [INF] Executing endpoint 'WebAPI.Controllers.HoaDonController.Search (WebAPI)'
+2027-01-01 22:30:30.521 +07:00 [INF] Route matched with {action = "Search", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(Model.TimKiemModel) on controller WebAPI.Controllers.HoaDonController (WebAPI).
+2027-01-01 22:30:30.563 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.ResponseModel'.
+2027-01-01 22:30:30.572 +07:00 [INF] Executed action WebAPI.Controllers.HoaDonController.Search (WebAPI) in 47.8681ms
+2027-01-01 22:30:30.574 +07:00 [INF] Executed endpoint 'WebAPI.Controllers.HoaDonController.Search (WebAPI)'
+2027-01-01 22:30:30.576 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5004/api/HoaDon/search - 200 null application/json; charset=utf-8 65.5776ms

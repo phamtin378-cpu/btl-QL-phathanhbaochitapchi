@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Đăng ký đặt báo</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2 mb-3" id="menu"></div>
+        <div class="col-md-10">
+            <div class="khung">
+                <h4>Đăng ký đặt báo</h4>
+                <div class="form-inline mb-3">
+                    <input id="tuKhoa" class="form-control mr-2" placeholder="Họ tên, tạp chí, mã...">
+                    <select id="locTrangThai" class="form-control mr-2">
+                        <option value="">-- Mọi trạng thái --</option>
+                        <option value="ChoThanhToan">Chờ thanh toán</option>
+                        <option value="DangHieuLuc">Đang hiệu lực</option>
+                        <option value="HetHan">Hết hạn</option>
+                        <option value="DaHuy">Đã huỷ</option>
+                    </select>
+                    <button id="btnTim" class="btn btn-primary mr-2">Tìm</button>
+                    <button id="btnThem" class="btn btn-success">Đặt báo cho độc giả</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover table-sm">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Mã</th>
+                                <th>Độc giả</th>
+                                <th>Tạp chí</th>
+                                <th>Gói</th>
+                                <th>Thời hạn</th>
+                                <th>Số tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody id="danhSach"></tbody>
+                    </table>
+                </div>
+                <div id="phanTrang"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Hộp nhập liệu (modal của Bootstrap), mở ra khi bấm nút -->
+<div class="modal fade" id="hopNhap">
+    <div class="modal-dialog">
+        <form id="formNhap" class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="tieuDe"></h5>
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Độc giả</label>
+                    <select name="ma_doc_gia" class="form-control">
+                        <option value="">-- Chọn độc giả --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Gói đăng ký</label>
+                    <select name="ma_goi" class="form-control">
+                        <option value="">-- Chọn gói --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Ngày bắt đầu (bỏ trống: từ hôm nay)</label>
+                    <input name="ngay_bat_dau" type="date" class="form-control">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Đóng</button>
+                <button type="submit" class="btn btn-primary">Lưu</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/admin-dangky.js"></script>
+</body>
+</html>

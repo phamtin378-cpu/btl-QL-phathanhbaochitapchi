@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Theo dõi giao báo</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container">
+    <div class="khung">
+        <h4>Theo dõi giao báo</h4>
+        <div class="form-inline mb-3">
+            <select id="locTrangThai" class="form-control mr-2">
+                <option value="">-- Mọi trạng thái --</option>
+                <option value="ChoGiao">Chờ giao</option>
+                <option value="DangGiao">Đang giao</option>
+                <option value="DaGiao">Đã giao</option>
+                <option value="GiaoThatBai">Giao thất bại</option>
+            </select>
+            <button id="btnTim" class="btn btn-primary mr-2">Tìm</button>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover table-sm">
+                <thead class="thead-light">
+                    <tr>
+                        <th>Mã phiếu</th>
+                        <th>Tạp chí</th>
+                        <th>Số báo</th>
+                        <th>Địa chỉ giao</th>
+                        <th>Trạng thái</th>
+                        <th>Ngày giao</th>
+                        <th>Ghi chú</th>
+                    </tr>
+                </thead>
+                <tbody id="danhSach"></tbody>
+            </table>
+        </div>
+        <div id="phanTrang"></div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/giaobao.js"></script>
+</body>
+</html>

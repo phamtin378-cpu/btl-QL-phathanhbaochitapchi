@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="khung">
+                <h4>Đăng ký tài khoản độc giả</h4>
+                <form id="formNhap">
+                    <div class="form-group">
+                        <label>Tài khoản</label>
+                        <input name="tai_khoan" type="text" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mật khẩu</label>
+                        <input name="mat_khau" type="password" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Họ tên</label>
+                        <input name="ho_ten" type="text" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input name="email" type="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input name="so_dien_thoai" type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Địa chỉ nhận báo</label>
+                        <input name="dia_chi" type="text" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Đăng ký</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/dangkytaikhoan.js"></script>
+</body>
+</html>

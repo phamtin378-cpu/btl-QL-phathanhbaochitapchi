@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Báo cáo</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2 mb-3" id="menu"></div>
+        <div class="col-md-10">
+            <div class="khung">
+                <h4>Báo cáo</h4>
+                <div class="form-inline mb-3">
+                    <label class="mr-2">Từ ngày</label>
+                    <input type="date" id="tuNgay" class="form-control mr-2">
+                    <label class="mr-2">đến ngày</label>
+                    <input type="date" id="denNgay" class="form-control mr-2">
+                    <button id="btnTim" class="btn btn-primary">Xem</button>
+                </div>
+
+                <div class="form-inline mb-2">
+                    <h5 class="mr-3 mb-0">Doanh thu</h5>
+                    <select id="nhomDoanhThu" class="form-control form-control-sm">
+                        <option value="thang">Theo tháng</option>
+                        <option value="tap_chi">Theo tạp chí</option>
+                        <option value="phuong_thuc">Theo phương thức</option>
+                        <option value="ngay">Theo ngày</option>
+                    </select>
+                </div>
+                <table class="table table-bordered table-sm">
+                    <thead class="thead-light">
+                        <tr>
+                            <th style="width: 30%">Nhóm</th>
+                            <th>Số giao dịch</th>
+                            <th>Doanh thu</th>
+                            <th style="width: 40%">Biểu đồ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dsDoanhThu"></tbody>
+                </table>
+
+                <div class="form-inline mb-2 mt-4">
+                    <h5 class="mr-3 mb-0">Số lượng phát hành</h5>
+                    <select id="nhomSoLuong" class="form-control form-control-sm">
+                        <option value="so_bao">Theo số báo</option>
+                        <option value="tap_chi">Theo tạp chí</option>
+                        <option value="thang">Theo tháng</option>
+                    </select>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Nhóm</th>
+                                <th>Số đăng ký</th>
+                                <th>Duyệt in</th>
+                                <th>In thực tế</th>
+                                <th>Đã giao</th>
+                                <th>Giao thất bại</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dsSoLuong"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/admin-baocao.js"></script>
+</body>
+</html>

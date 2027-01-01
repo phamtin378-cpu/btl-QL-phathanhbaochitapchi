@@ -1,0 +1,28 @@
+2027-01-01 22:28:22.534 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2027-01-01 22:28:22.777 +07:00 [INF] Now listening on: http://localhost:5003
+2027-01-01 22:28:22.835 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2027-01-01 22:28:22.837 +07:00 [INF] Hosting environment: Development
+2027-01-01 22:28:22.838 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-DocGia\BaoChi-DocGia
+2027-01-01 22:28:23.405 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/index.html - null null
+2027-01-01 22:28:23.708 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/index.html - 200 null text/html;charset=utf-8 303.1288ms
+2027-01-01 22:28:23.743 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - null null
+2027-01-01 22:28:23.763 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 19.8208ms
+2027-01-01 22:28:24.057 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/_vs/browserLink - null null
+2027-01-01 22:28:24.152 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 94.6856ms
+2027-01-01 22:28:24.221 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - null null
+2027-01-01 22:28:24.279 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/swagger/favicon-32x32.png - null null
+2027-01-01 22:28:24.280 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 58.9433ms
+2027-01-01 22:28:24.323 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2027-01-01 22:28:24.332 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/swagger/favicon-32x32.png - 200 628 image/png 52.0788ms
+2027-01-01 22:28:34.465 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5003/health - null null
+2027-01-01 22:28:35.551 +07:00 [INF] Executing endpoint 'Health checks'
+2027-01-01 22:28:35.980 +07:00 [INF] Executed endpoint 'Health checks'
+2027-01-01 22:28:35.987 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5003/health - 200 null application/json; charset=utf-8 1521.9533ms
+2027-01-01 22:29:37.415 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5003/api/TapChi/search - application/json 78
+2027-01-01 22:29:37.441 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:29:37.448 +07:00 [INF] Executing endpoint 'BaoChi_DocGia.Controllers.TapChiController.Search (BaoChi-DocGia)'
+2027-01-01 22:29:37.483 +07:00 [INF] Route matched with {action = "Search", controller = "TapChi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_DocGia.Models.TimKiemModel) on controller BaoChi_DocGia.Controllers.TapChiController (BaoChi-DocGia).
+2027-01-01 22:29:37.654 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_DocGia.Code.ResponseModel'.
+2027-01-01 22:29:37.687 +07:00 [INF] Executed action BaoChi_DocGia.Controllers.TapChiController.Search (BaoChi-DocGia) in 196.423ms
+2027-01-01 22:29:37.689 +07:00 [INF] Executed endpoint 'BaoChi_DocGia.Controllers.TapChiController.Search (BaoChi-DocGia)'
+2027-01-01 22:29:37.692 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5003/api/TapChi/search - 200 null application/json; charset=utf-8 277.1907ms

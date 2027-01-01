@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lệnh in</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="thanh-tren"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2 mb-3" id="menu"></div>
+        <div class="col-md-10">
+            <div class="khung">
+                <h4>Lệnh in</h4>
+                <p class="text-muted">Biên tập viên lập lệnh in ở trang Số báo. Quản trị duyệt số lượng, sau đó biên tập viên xác nhận số bản in thực tế.</p>
+                <div class="form-inline mb-3">
+                    <input id="tuKhoa" class="form-control mr-2" placeholder="Tên tạp chí, số báo...">
+                    <select id="locTrangThai" class="form-control mr-2">
+                        <option value="">-- Mọi trạng thái --</option>
+                        <option value="ChoDuyet">Chờ duyệt</option>
+                        <option value="DaKhoa">Đã duyệt</option>
+                        <option value="DaIn">Đã in</option>
+                        <option value="TuChoi">Từ chối</option>
+                    </select>
+                    <button id="btnTim" class="btn btn-primary mr-2">Tìm</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover table-sm">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Mã</th>
+                                <th>Số báo</th>
+                                <th>Số đăng ký</th>
+                                <th>Đề xuất in</th>
+                                <th>Tối đa</th>
+                                <th>Duyệt</th>
+                                <th>In thực tế</th>
+                                <th>Trạng thái</th>
+                                <th>Ghi chú</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody id="danhSach"></tbody>
+                    </table>
+                </div>
+                <div id="phanTrang"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Thứ tự nạp: jQuery trước, rồi Bootstrap, rồi file dùng chung, cuối cùng là file riêng của trang -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/global.js"></script>
+<script src="assets/js/admin-lenhin.js"></script>
+</body>
+</html>

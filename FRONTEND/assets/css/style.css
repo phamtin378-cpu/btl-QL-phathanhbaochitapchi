@@ -1,0 +1,23 @@
+/* CSS riêng của bài. Phần lớn giao diện dùng class có sẵn của Bootstrap,
+   file này chỉ sửa thêm vài chỗ. */
+body { background: #f5f6f8; }
+
+/* Khung trắng bọc nội dung từng trang */
+.khung { background: #fff; border: 1px solid #ddd; padding: 15px; margin-bottom: 20px; }
+
+/* Menu bên trái của trang quản lý */
+#menu a { display: block; padding: 9px 12px; color: #333; background: #fff; border: 1px solid #ddd; border-top: 0; }
+#menu a:first-child { border-top: 1px solid #ddd; }
+#menu a:hover { background: #eef3fa; text-decoration: none; }
+#menu a.dang-chon { background: #007bff; color: #fff; }
+
+/* Bảng danh sách */
+.table td, .table th { vertical-align: middle; }
+td .btn { margin: 1px; }
+
+/* Ảnh bìa tạp chí */
+.anh-bia { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.anh-nho { width: 45px; height: 60px; object-fit: cover; }
+
+/* Ô thông báo ở góc trên bên phải (hàm thongBao trong global.js) */
+#thong-bao { position: fixed; top: 15px; right: 15px; z-index: 2000; max-width: 400px; }

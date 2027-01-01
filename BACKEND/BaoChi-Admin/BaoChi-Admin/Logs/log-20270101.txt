@@ -1,0 +1,100 @@
+2027-01-01 22:28:01.512 +07:00 [INF] User profile is available. Using 'C:\Users\Acer\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2027-01-01 22:28:01.748 +07:00 [INF] Now listening on: http://localhost:5001
+2027-01-01 22:28:01.804 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2027-01-01 22:28:01.805 +07:00 [INF] Hosting environment: Development
+2027-01-01 22:28:01.807 +07:00 [INF] Content root path: D:\btl-QL-phathanhbaochitapchi\BACKEND\BaoChi-Admin\BaoChi-Admin
+2027-01-01 22:28:02.165 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/index.html - null null
+2027-01-01 22:28:02.390 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 229.803ms
+2027-01-01 22:28:02.755 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2027-01-01 22:28:02.755 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/_vs/browserLink - null null
+2027-01-01 22:28:02.766 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 11.6585ms
+2027-01-01 22:28:02.854 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 99.8862ms
+2027-01-01 22:28:03.017 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/Users/refresh-token - application/json 108
+2027-01-01 22:28:03.047 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/favicon-32x32.png - null null
+2027-01-01 22:28:03.077 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2027-01-01 22:28:03.080 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/favicon-32x32.png - 200 628 image/png 34.0266ms
+2027-01-01 22:28:03.099 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:28:04.368 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin)'
+2027-01-01 22:28:04.401 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RefreshToken(BaoChi_Admin.Models.RefreshTokenModel) on controller BaoChi_Admin.Controllers.UsersController (BaoChi-Admin).
+2027-01-01 22:28:05.019 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`7[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2027-01-01 22:28:05.037 +07:00 [INF] Executed action BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin) in 627.976ms
+2027-01-01 22:28:05.039 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.UsersController.RefreshToken (BaoChi-Admin)'
+2027-01-01 22:28:05.043 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/Users/refresh-token - 200 null application/json; charset=utf-8 2025.489ms
+2027-01-01 22:28:05.050 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - null null
+2027-01-01 22:28:05.080 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.6443ms
+2027-01-01 22:28:34.256 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/health - null null
+2027-01-01 22:28:34.265 +07:00 [INF] Executing endpoint 'Health checks'
+2027-01-01 22:28:34.338 +07:00 [INF] Executed endpoint 'Health checks'
+2027-01-01 22:28:34.347 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/health - 200 null application/json; charset=utf-8 91.9135ms
+2027-01-01 22:30:14.675 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5001/api/BaoCao/tong-quan - null null
+2027-01-01 22:30:14.687 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:14.764 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.BaoCaoController.TongQuan (BaoChi-Admin)'
+2027-01-01 22:30:14.768 +07:00 [INF] Route matched with {action = "TongQuan", controller = "BaoCao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TongQuan() on controller BaoChi_Admin.Controllers.BaoCaoController (BaoChi-Admin).
+2027-01-01 22:30:14.822 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Models.TongQuanModel'.
+2027-01-01 22:30:14.842 +07:00 [INF] Executed action BaoChi_Admin.Controllers.BaoCaoController.TongQuan (BaoChi-Admin) in 70.8501ms
+2027-01-01 22:30:14.845 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.BaoCaoController.TongQuan (BaoChi-Admin)'
+2027-01-01 22:30:14.847 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5001/api/BaoCao/tong-quan - 200 null application/json; charset=utf-8 172.0517ms
+2027-01-01 22:30:23.672 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/DocGia/search - application/json 44
+2027-01-01 22:30:23.681 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:23.685 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:23.690 +07:00 [INF] Route matched with {action = "Search", controller = "DocGia"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.DocGiaController (BaoChi-Admin).
+2027-01-01 22:30:23.740 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:23.753 +07:00 [INF] Executed action BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin) in 58.52ms
+2027-01-01 22:30:23.755 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:23.757 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/DocGia/search - 200 null application/json; charset=utf-8 86.7356ms
+2027-01-01 22:30:24.711 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/GoiDangKy/search - application/json 60
+2027-01-01 22:30:24.716 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:24.717 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin)'
+2027-01-01 22:30:24.720 +07:00 [INF] Route matched with {action = "Search", controller = "GoiDangKy"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.GoiDangKyController (BaoChi-Admin).
+2027-01-01 22:30:24.805 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:24.814 +07:00 [INF] Executed action BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin) in 90.4624ms
+2027-01-01 22:30:24.817 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin)'
+2027-01-01 22:30:24.819 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/GoiDangKy/search - 200 null application/json; charset=utf-8 108.312ms
+2027-01-01 22:30:26.437 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/DocGia/search - application/json 15
+2027-01-01 22:30:26.454 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/GoiDangKy/search - application/json 38
+2027-01-01 22:30:26.457 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:26.464 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:26.467 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:26.470 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin)'
+2027-01-01 22:30:26.471 +07:00 [INF] Route matched with {action = "Search", controller = "DocGia"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.DocGiaController (BaoChi-Admin).
+2027-01-01 22:30:26.473 +07:00 [INF] Route matched with {action = "Search", controller = "GoiDangKy"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.GoiDangKyController (BaoChi-Admin).
+2027-01-01 22:30:26.496 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:26.499 +07:00 [INF] Executed action BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin) in 22.244ms
+2027-01-01 22:30:26.501 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:26.501 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:26.502 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/DocGia/search - 200 null application/json; charset=utf-8 66.3454ms
+2027-01-01 22:30:26.505 +07:00 [INF] Executed action BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin) in 25.2995ms
+2027-01-01 22:30:26.512 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.GoiDangKyController.Search (BaoChi-Admin)'
+2027-01-01 22:30:26.513 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/GoiDangKy/search - 200 null application/json; charset=utf-8 59.7782ms
+2027-01-01 22:30:31.290 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/Users/search - application/json 73
+2027-01-01 22:30:31.296 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:31.299 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.UsersController.Search (BaoChi-Admin)'
+2027-01-01 22:30:31.305 +07:00 [INF] Route matched with {action = "Search", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.UsersController (BaoChi-Admin).
+2027-01-01 22:30:31.342 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:31.349 +07:00 [INF] Executed action BaoChi_Admin.Controllers.UsersController.Search (BaoChi-Admin) in 41.3038ms
+2027-01-01 22:30:31.351 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.UsersController.Search (BaoChi-Admin)'
+2027-01-01 22:30:31.353 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/Users/search - 200 null application/json; charset=utf-8 63.754ms
+2027-01-01 22:30:31.878 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/BaoCao/doanh-thu - application/json 52
+2027-01-01 22:30:31.900 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:31.902 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.BaoCaoController.DoanhThu (BaoChi-Admin)'
+2027-01-01 22:30:31.905 +07:00 [INF] Route matched with {action = "DoanhThu", controller = "BaoCao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DoanhThu(BaoChi_Admin.Models.LocBaoCaoModel) on controller BaoChi_Admin.Controllers.BaoCaoController (BaoChi-Admin).
+2027-01-01 22:30:31.910 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/BaoCao/so-luong-phat-hanh - application/json 53
+2027-01-01 22:30:31.928 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:31.930 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.BaoCaoController.SoLuongPhatHanh (BaoChi-Admin)'
+2027-01-01 22:30:31.933 +07:00 [INF] Route matched with {action = "SoLuongPhatHanh", controller = "BaoCao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SoLuongPhatHanh(BaoChi_Admin.Models.LocBaoCaoModel) on controller BaoChi_Admin.Controllers.BaoCaoController (BaoChi-Admin).
+2027-01-01 22:30:31.960 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[BaoChi_Admin.Models.BaoCaoDoanhThuModel, BaoChi-Admin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2027-01-01 22:30:31.964 +07:00 [INF] Executed action BaoChi_Admin.Controllers.BaoCaoController.DoanhThu (BaoChi-Admin) in 40.1095ms
+2027-01-01 22:30:31.964 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[BaoChi_Admin.Models.BaoCaoSoLuongModel, BaoChi-Admin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2027-01-01 22:30:31.967 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.BaoCaoController.DoanhThu (BaoChi-Admin)'
+2027-01-01 22:30:31.970 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/BaoCao/doanh-thu - 200 null application/json; charset=utf-8 92.7744ms
+2027-01-01 22:30:31.971 +07:00 [INF] Executed action BaoChi_Admin.Controllers.BaoCaoController.SoLuongPhatHanh (BaoChi-Admin) in 36.1043ms
+2027-01-01 22:30:31.978 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.BaoCaoController.SoLuongPhatHanh (BaoChi-Admin)'
+2027-01-01 22:30:31.980 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/BaoCao/so-luong-phat-hanh - 200 null application/json; charset=utf-8 69.8716ms
+2027-01-01 22:30:34.717 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5001/api/DocGia/search - application/json 44
+2027-01-01 22:30:34.730 +07:00 [INF] CORS policy execution successful.
+2027-01-01 22:30:34.732 +07:00 [INF] Executing endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:34.735 +07:00 [INF] Route matched with {action = "Search", controller = "DocGia"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(BaoChi_Admin.Models.TimKiemModel) on controller BaoChi_Admin.Controllers.DocGiaController (BaoChi-Admin).
+2027-01-01 22:30:34.753 +07:00 [INF] Executing OkObjectResult, writing value of type 'BaoChi_Admin.Code.ResponseModel'.
+2027-01-01 22:30:34.761 +07:00 [INF] Executed action BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin) in 22.705ms
+2027-01-01 22:30:34.766 +07:00 [INF] Executed endpoint 'BaoChi_Admin.Controllers.DocGiaController.Search (BaoChi-Admin)'
+2027-01-01 22:30:34.767 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5001/api/DocGia/search - 200 null application/json; charset=utf-8 50.6792ms
